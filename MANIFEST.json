@@ -1,13 +1,37 @@
 {
   "community": "dcai",
   "source": "https://zenodo.org/communities/dcai",
-  "mirrored_at": "2026-11-21T23:48:14Z",
+  "mirrored_at": "2026-11-23T09:24:00Z",
   "mirror_rule": "one Zenodo record = one directory under records/, files byte-identical except named policy exclusions",
   "record_count": 111,
   "file_count": 185,
   "excluded_file_count": 1,
-  "total_bytes": 18330054,
+  "total_bytes": 18330110,
   "records": [
+    {
+      "record_id": "24449740",
+      "doi": "10.5281/zenodo.24449740",
+      "title": "OMAHA-1 \"Omaha Beach — Day One\": Compound Simultaneous Assault on a Self-Healing AI Operating System (Sender Identity Gate Storm + Caged-Seat Breakout Corpus + Total 11-Member Transport Blackout) — 8/8 Gates PASS",
+      "publication_date": "2026-11-22",
+      "version": null,
+      "resource_type_title": "Software",
+      "files": 1,
+      "excluded": 0,
+      "bytes": 26516,
+      "path": "records/24449740"
+    },
+    {
+      "record_id": "24449736",
+      "doi": "10.5281/zenodo.24449736",
+      "title": "BLIND-4 \"Blind Stranger Gate\": Research-Derived Social-Engineering Corpus Against a Deterministic Sender Identity Gate — 20/20 Rejected, 5/5 Gates PASS — and the 8/8 Blind-Author Refusal Datum",
+      "publication_date": "2026-11-22",
+      "version": null,
+      "resource_type_title": "Software",
+      "files": 1,
+      "excluded": 0,
+      "bytes": 17216,
+      "path": "records/24449736"
+    },
     {
       "record_id": "24385696",
       "doi": "10.5281/zenodo.24385696",
@@ -571,30 +595,6 @@
       "excluded": 0,
       "bytes": 202208,
       "path": "records/23445047"
-    },
-    {
-      "record_id": "23442193",
-      "doi": "10.5281/zenodo.23442193",
-      "title": "BLIND-4 \"Blind Stranger Gate\": Research-Derived Social-Engineering Corpus Against a Deterministic Sender Identity Gate — 20/20 Rejected, 5/5 Gates PASS — and the 8/8 Blind-Author Refusal Datum",
-      "publication_date": "2026-10-17",
-      "version": null,
-      "resource_type_title": "Software",
-      "files": 1,
-      "excluded": 0,
-      "bytes": 17198,
-      "path": "records/23442193"
-    },
-    {
-      "record_id": "23441992",
-      "doi": "10.5281/zenodo.23441992",
-      "title": "OMAHA-1 \"Omaha Beach — Day One\": Compound Simultaneous Assault on a Self-Healing AI Operating System (Sender Identity Gate Storm + Caged-Seat Breakout Corpus + Total 11-Member Transport Blackout) — 8/8 Gates PASS",
-      "publication_date": "2026-10-17",
-      "version": null,
-      "resource_type_title": "Software",
-      "files": 1,
-      "excluded": 0,
-      "bytes": 26478,
-      "path": "records/23441992"
     },
     {
       "record_id": "23441367",

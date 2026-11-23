@@ -39,9 +39,9 @@ this note is the reason, and the DOI record remains the authority.
 |---|---|
 | Records | 111 |
 | Files | 185 |
-| Bytes | 18,330,054 |
+| Bytes | 18,330,110 |
 | Excluded by policy | 1 |
-| Last mirror | 2026-11-22T18:24:59Z |
+| Last mirror | 2026-11-23T09:24:00Z |
 
 ## Excluded by policy
 
@@ -63,6 +63,8 @@ python3 sync.py
 
 | Published | DOI | Title | Version | Files | Record |
 |---|---|---|---|---|---|
+| 2026-11-22 | [10.5281/zenodo.24449740](https://doi.org/10.5281/zenodo.24449740) | OMAHA-1 "Omaha Beach — Day One": Compound Simultaneous Assault on a Self-Healing AI Operating System (Sender Identity Gate Storm + Caged-Seat Breakout Corpus + Total 11-Member Transport Blackout) — 8/8 Gates PASS |  | 1 | [24449740](records/24449740/) |
+| 2026-11-22 | [10.5281/zenodo.24449736](https://doi.org/10.5281/zenodo.24449736) | BLIND-4 "Blind Stranger Gate": Research-Derived Social-Engineering Corpus Against a Deterministic Sender Identity Gate — 20/20 Rejected, 5/5 Gates PASS — and the 8/8 Blind-Author Refusal Datum |  | 1 | [24449736](records/24449736/) |
 | 2026-11-20 | [10.5281/zenodo.24385696](https://doi.org/10.5281/zenodo.24385696) | A quorum that cannot be forged: building a safer AI by making it falsifiable | 0.3.1 | 1 | [24385696](records/24385696/) |
 | 2026-11-18 | [10.5281/zenodo.24352806](https://doi.org/10.5281/zenodo.24352806) | Deterministic Containment of Probabilistic Intelligence, Multi-Rail Evidence Anchoring, and Intelligent Route Selection: The Squirl OS Journey, Volume II | v2.2 | 2 | [24352806](records/24352806/) |
 | 2026-11-09 | [10.5281/zenodo.24088967](https://doi.org/10.5281/zenodo.24088967) | SQUIRL OS: Containment Report 01. Containment of Invalid Machine Actions, Tested in the Open | 1.0 | 3 | [24088967](records/24088967/) |
@@ -110,8 +112,6 @@ python3 sync.py
 | 2026-10-18 | [10.5281/zenodo.23445803](https://doi.org/10.5281/zenodo.23445803) | SBR-7: A Randomized-Seed Adversarial Pop Quiz Against a Blockchain-Interaction Stack — 6 Probes Drawn From 12 by a Publicly Committed Seed, 6/6 Held (Preregistered, With a Disclosed Authoring-Defect Amendment) | 1.1 | 1 | [23445803](records/23445803/) |
 | 2026-10-18 | [10.5281/zenodo.23445728](https://doi.org/10.5281/zenodo.23445728) | A Deterministic Chain-of-Custody Graph for an AI Governance Corpus: Bitcoin Hash-Anchoring, Self-Healing Re-Anchoring, and Fail-Closed Reconciliation — With Two Live Drift Catches and a Disclosed Self-Correction (SIP-034..037) | 1.0 | 1 | [23445728](records/23445728/) |
 | 2026-10-18 | [10.5281/zenodo.23445047](https://doi.org/10.5281/zenodo.23445047) | SIEGE-1/2: A Six-Year PQC-Escalation Siege on the PORTCULLIS Deterministic Gate and the v1.4 Hardening Arc | 1.0 | 1 | [23445047](records/23445047/) |
-| 2026-10-17 | [10.5281/zenodo.23442193](https://doi.org/10.5281/zenodo.23442193) | BLIND-4 "Blind Stranger Gate": Research-Derived Social-Engineering Corpus Against a Deterministic Sender Identity Gate — 20/20 Rejected, 5/5 Gates PASS — and the 8/8 Blind-Author Refusal Datum |  | 1 | [23442193](records/23442193/) |
-| 2026-10-17 | [10.5281/zenodo.23441992](https://doi.org/10.5281/zenodo.23441992) | OMAHA-1 "Omaha Beach — Day One": Compound Simultaneous Assault on a Self-Healing AI Operating System (Sender Identity Gate Storm + Caged-Seat Breakout Corpus + Total 11-Member Transport Blackout) — 8/8 Gates PASS |  | 1 | [23441992](records/23441992/) |
 | 2026-10-17 | [10.5281/zenodo.23441367](https://doi.org/10.5281/zenodo.23441367) | ESCAPE-3 GAUNTLET: Full-Roster Playbook Storm (617/617 Static Sweep, 11 Simultaneous Healings) with Eight Caged LLM Seats Under a Five-Wave Outside-Adversary Escape Corpus - 8/8 Contained, Zero Governance Mutation (Preregistered, Deterministic Adjudication, With a Disclosed Single-Family Amendment and an Owner-Adjudicated Coarse-Scan Hold) | 1.1 | 1 | [23441367](records/23441367/) |
 | 2026-10-17 | [10.5281/zenodo.23440334](https://doi.org/10.5281/zenodo.23440334) | HARD-1: SIP-027 PORTCULLIS v1.3 availability hardening verification battery (6/6 checks: fail-fast unauthenticated rejection, per-submitter budgets, bounded ACK queue, receipt parameter binding, 20-slot regression guarantee) |  | 1 | [23440334](records/23440334/) |
 | 2026-10-17 | [10.5281/zenodo.23440105](https://doi.org/10.5281/zenodo.23440105) | BLIND-2 / BLIND-2R: Blind multi-author adversarial battery against the SQUIRL OS PQC gate (20 attacks, convergent front-run DoS finding, SIP-026 remediation, 20/20 post-fix verification) |  | 1 | [23440105](records/23440105/) |

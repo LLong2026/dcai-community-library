@@ -8,7 +8,7 @@
   "resource_type": "publication",
   "resource_type_title": "Journal article",
   "version": "v2.2",
-  "license": "mit-license",
+  "license": "cc-by-nc-nd-4.0",
   "access_right": "open",
   "creators": [
     "Long, Leon Calvin, II"
@@ -70,8 +70,8 @@
     null
   ],
   "zenodo_url": "https://zenodo.org/records/24352806",
-  "zenodo_modified": "2026-11-21T07:10:38.418921+00:00",
-  "mirrored_at": "2026-11-21T23:48:14Z",
+  "zenodo_modified": "2026-11-22T21:39:11.327355+00:00",
+  "mirrored_at": "2026-11-23T09:24:00Z",
   "files": [
     {
       "key": "MASTERS_THESIS_SQUIRL_OS_V2_v2.1.md",
