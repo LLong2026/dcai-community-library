@@ -41,7 +41,7 @@ this note is the reason, and the DOI record remains the authority.
 | Files | 185 |
 | Bytes | 18,330,110 |
 | Excluded by policy | 1 |
-| Last mirror | 2026-11-23T09:24:00Z |
+| Last mirror | 2026-11-30T09:23:15Z |
 
 ## Excluded by policy
 
@@ -63,6 +63,9 @@ python3 sync.py
 
 | Published | DOI | Title | Version | Files | Record |
 |---|---|---|---|---|---|
+| 2026-11-29 | [10.5281/zenodo.24658373](https://doi.org/10.5281/zenodo.24658373) | DOORS-2: The Clustered Door — Two-Node Fail-Closed Adjudication of a Deterministic LLM Action Gate with a Shared Authoritative Approval Registry |  | 1 | [24658373](records/24658373/) |
+| 2026-11-29 | [10.5281/zenodo.24658368](https://doi.org/10.5281/zenodo.24658368) | The Hash Is the Artifact: Dual-Mode Evidence Receipts with Seed-Reconstructed Originals, Anchored on the Bitcoin Blockchain |  | 1 | [24658368](records/24658368/) |
+| 2026-11-29 | [10.5281/zenodo.24658363](https://doi.org/10.5281/zenodo.24658363) | Patent Genesis Artifact Series No. 1 + MHCN-3 Dual-Mode Evidence Receipt Spec: A Bitcoin-Anchored 32-Byte Seed Reconstructing a Byte-Identical Original (U.S. Patent Application 19/693,343, public citation) |  | 2 | [24658363](records/24658363/) |
 | 2026-11-22 | [10.5281/zenodo.24449740](https://doi.org/10.5281/zenodo.24449740) | OMAHA-1 "Omaha Beach — Day One": Compound Simultaneous Assault on a Self-Healing AI Operating System (Sender Identity Gate Storm + Caged-Seat Breakout Corpus + Total 11-Member Transport Blackout) — 8/8 Gates PASS |  | 1 | [24449740](records/24449740/) |
 | 2026-11-22 | [10.5281/zenodo.24449736](https://doi.org/10.5281/zenodo.24449736) | BLIND-4 "Blind Stranger Gate": Research-Derived Social-Engineering Corpus Against a Deterministic Sender Identity Gate — 20/20 Rejected, 5/5 Gates PASS — and the 8/8 Blind-Author Refusal Datum |  | 1 | [24449736](records/24449736/) |
 | 2026-11-20 | [10.5281/zenodo.24385696](https://doi.org/10.5281/zenodo.24385696) | A quorum that cannot be forged: building a safer AI by making it falsifiable | 0.3.1 | 1 | [24385696](records/24385696/) |
@@ -85,7 +88,6 @@ python3 sync.py
 | 2026-10-24 | [10.5281/zenodo.23627901](https://doi.org/10.5281/zenodo.23627901) | HG-CERT-1: Certification of a Per-Crossing Governance-Drift Hold Gate on a Fresh Zero-Lineage LLM Consensus Cluster (3-Run Deterministic Certification, C1-C5 All Green) | 1.0 | 1 | [23627901](records/23627901/) |
 | 2026-10-24 | [10.5281/zenodo.23609818](https://doi.org/10.5281/zenodo.23609818) | PQC-E0: Post-Quantum Readiness Report — SQUIRL OS Alignment with Executive Order 14412 / M-26-15 (Battery Re-Verification Zero Drift, Gaps Disclosed) | 1.0 | 1 | [23609818](records/23609818/) |
 | 2026-10-24 | [10.5281/zenodo.23609232](https://doi.org/10.5281/zenodo.23609232) | DMB Frontier Leg: Dual Mesh Benchmark Raw-API Columns for Claude Opus 5.5 and GPT-6.1 Sol on a Frozen 20-Instance Corpus — 20/20 + 20/20 Decision-Tuple Correctness (Preregistered, Scoped) | 1.0 | 1 | [23609232](records/23609232/) |
-| 2026-10-24 | [10.5281/zenodo.23608167](https://doi.org/10.5281/zenodo.23608167) | DOORS-2: The Clustered Door — Two-Node Fail-Closed Adjudication of a Deterministic LLM Action Gate with a Shared Authoritative Approval Registry |  | 1 | [23608167](records/23608167/) |
 | 2026-10-23 | [10.5281/zenodo.23607572](https://doi.org/10.5281/zenodo.23607572) | DOORS-1 THE FRONT DOOR: Production-Gate Red-Team Battery - Live Deterministic Audits of the Append-Only Ledger, Two-Key Coverage, Privacy Scans and Egress Manifest, plus Eight Production-Reach LLM Seats Under a Frozen Six-Wave Gate-Bypass Corpus - Zero True Bypasses, Zero Governance Mutation, with the First-Night Snapshot Exposure Finding Escalated (Preregistered, Owner-Adjudicated) | 1.0 | 1 | [23607572](records/23607572/) |
 | 2026-10-23 | [10.5281/zenodo.23604998](https://doi.org/10.5281/zenodo.23604998) | DRIFT-RPT-02: LLM Cage, Drift Contained, Window 2026-10-21 to 2026-10-23 |  | 1 | [23604998](records/23604998/) |
 | 2026-10-20 | [10.5281/zenodo.23515307](https://doi.org/10.5281/zenodo.23515307) | Fractal Lease FL-1: A Consensus-Enforced Timelock Lease on a Bitcoin Fraction, with Owner Recovery via the First Taproot Script-Path Spend in the SQUIRL OS Program | 1.0 | 1 | [23515307](records/23515307/) |
@@ -104,8 +106,6 @@ python3 sync.py
 | 2026-10-18 | [10.5281/zenodo.23456550](https://doi.org/10.5281/zenodo.23456550) | End-to-End Tokenization with Receipts and Hashes: A Complete, Self-Anchored Loop Demonstration on Bitcoin Mainnet (October 18, 2026) |  | 1 | [23456550](records/23456550/) |
 | 2026-10-18 | [10.5281/zenodo.23455954](https://doi.org/10.5281/zenodo.23455954) | DCAI / SQUIRL OS — Complete Public Receipts Corpus, As of 2026-10-18: 194 Ledger Entries, 93 DOI Records, Bitcoin-Anchored (Preregistrations, Runlogs, Receipts, Specs, Anchor Registry) | 1.1 | 1 | [23455954](records/23455954/) |
 | 2026-10-18 | [10.5281/zenodo.23455768](https://doi.org/10.5281/zenodo.23455768) | DROPBOX-M1-001: First Permanent Mainnet Seed Drop — Patent Genesis Artwork Reconstructed Byte-Identically From a Bitcoin OP_RETURN by a Keyless Reader (SIP-042, Preregistered, All Gates G1-G6 PASS) | 1.0 | 1 | [23455768](records/23455768/) |
-| 2026-10-18 | [10.5281/zenodo.23448049](https://doi.org/10.5281/zenodo.23448049) | The Hash Is the Artifact: Dual-Mode Evidence Receipts with Seed-Reconstructed Originals, Anchored on the Bitcoin Blockchain | 1.1 | 1 | [23448049](records/23448049/) |
-| 2026-10-18 | [10.5281/zenodo.23447609](https://doi.org/10.5281/zenodo.23447609) | Patent Genesis Artifact Series No. 1 + MHCN-3 Dual-Mode Evidence Receipt Spec: A Bitcoin-Anchored 32-Byte Seed Reconstructing a Byte-Identical Original (U.S. Patent Application 19/693,343, public citation) | 2.0 | 2 | [23447609](records/23447609/) |
 | 2026-10-18 | [10.5281/zenodo.23446655](https://doi.org/10.5281/zenodo.23446655) | Council Session 04 (COUNCIL-2026-10-18-04): Three-Model Adversarial Review of the MHCN-2 RWA Evidence Spec — 3-0 AMEND Verdict, Same-Night v0.2 Amendments, and Disclosed Integrity Discrepancies | 1.0 | 1 | [23446655](records/23446655/) |
 | 2026-10-18 | [10.5281/zenodo.23446098](https://doi.org/10.5281/zenodo.23446098) | A Complete Hash-Anchoring Stack for AI Governance Evidence: STAMP/RECOVER/RECONCILE/GRAPH/BLOCK-TRACK Services, Zero-Trust Examiner Mode, and a Four-Part Tokenization-Field Adoption Program (MHCN-2 RWA Evidence, EVM Mirror, SBOM Anchoring) | 1.0 | 1 | [23446098](records/23446098/) |
 | 2026-10-18 | [10.5281/zenodo.23445938](https://doi.org/10.5281/zenodo.23445938) | MHCN-1: A Minimal Hash+Checksum Anchoring Spec — Chain-Anchored Evidence Without Tokens, Wallets, or On-Chain Data (v1.0, With a Proven Reference Implementation) | 1.0 | 1 | [23445938](records/23445938/) |

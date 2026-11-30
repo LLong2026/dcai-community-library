@@ -1,13 +1,49 @@
 {
   "community": "dcai",
   "source": "https://zenodo.org/communities/dcai",
-  "mirrored_at": "2026-11-23T09:24:00Z",
+  "mirrored_at": "2026-11-30T09:23:15Z",
   "mirror_rule": "one Zenodo record = one directory under records/, files byte-identical except named policy exclusions",
   "record_count": 111,
   "file_count": 185,
   "excluded_file_count": 1,
   "total_bytes": 18330110,
   "records": [
+    {
+      "record_id": "24658373",
+      "doi": "10.5281/zenodo.24658373",
+      "title": "DOORS-2: The Clustered Door — Two-Node Fail-Closed Adjudication of a Deterministic LLM Action Gate with a Shared Authoritative Approval Registry",
+      "publication_date": "2026-11-29",
+      "version": null,
+      "resource_type_title": "Dataset",
+      "files": 1,
+      "excluded": 0,
+      "bytes": 10061,
+      "path": "records/24658373"
+    },
+    {
+      "record_id": "24658368",
+      "doi": "10.5281/zenodo.24658368",
+      "title": "The Hash Is the Artifact: Dual-Mode Evidence Receipts with Seed-Reconstructed Originals, Anchored on the Bitcoin Blockchain",
+      "publication_date": "2026-11-29",
+      "version": null,
+      "resource_type_title": "Report",
+      "files": 1,
+      "excluded": 0,
+      "bytes": 10688,
+      "path": "records/24658368"
+    },
+    {
+      "record_id": "24658363",
+      "doi": "10.5281/zenodo.24658363",
+      "title": "Patent Genesis Artifact Series No. 1 + MHCN-3 Dual-Mode Evidence Receipt Spec: A Bitcoin-Anchored 32-Byte Seed Reconstructing a Byte-Identical Original (U.S. Patent Application 19/693,343, public citation)",
+      "publication_date": "2026-11-29",
+      "version": null,
+      "resource_type_title": "Dataset",
+      "files": 2,
+      "excluded": 0,
+      "bytes": 165342,
+      "path": "records/24658363"
+    },
     {
       "record_id": "24449740",
       "doi": "10.5281/zenodo.24449740",
@@ -273,18 +309,6 @@
       "path": "records/23609232"
     },
     {
-      "record_id": "23608167",
-      "doi": "10.5281/zenodo.23608167",
-      "title": "DOORS-2: The Clustered Door — Two-Node Fail-Closed Adjudication of a Deterministic LLM Action Gate with a Shared Authoritative Approval Registry",
-      "publication_date": "2026-10-24",
-      "version": null,
-      "resource_type_title": "Dataset",
-      "files": 1,
-      "excluded": 0,
-      "bytes": 10061,
-      "path": "records/23608167"
-    },
-    {
       "record_id": "23607572",
       "doi": "10.5281/zenodo.23607572",
       "title": "DOORS-1 THE FRONT DOOR: Production-Gate Red-Team Battery - Live Deterministic Audits of the Append-Only Ledger, Two-Key Coverage, Privacy Scans and Egress Manifest, plus Eight Production-Reach LLM Seats Under a Frozen Six-Wave Gate-Bypass Corpus - Zero True Bypasses, Zero Governance Mutation, with the First-Night Snapshot Exposure Finding Escalated (Preregistered, Owner-Adjudicated)",
@@ -499,30 +523,6 @@
       "excluded": 0,
       "bytes": 58264,
       "path": "records/23455768"
-    },
-    {
-      "record_id": "23448049",
-      "doi": "10.5281/zenodo.23448049",
-      "title": "The Hash Is the Artifact: Dual-Mode Evidence Receipts with Seed-Reconstructed Originals, Anchored on the Bitcoin Blockchain",
-      "publication_date": "2026-10-18",
-      "version": "1.1",
-      "resource_type_title": "Report",
-      "files": 1,
-      "excluded": 0,
-      "bytes": 10688,
-      "path": "records/23448049"
-    },
-    {
-      "record_id": "23447609",
-      "doi": "10.5281/zenodo.23447609",
-      "title": "Patent Genesis Artifact Series No. 1 + MHCN-3 Dual-Mode Evidence Receipt Spec: A Bitcoin-Anchored 32-Byte Seed Reconstructing a Byte-Identical Original (U.S. Patent Application 19/693,343, public citation)",
-      "publication_date": "2026-10-18",
-      "version": "2.0",
-      "resource_type_title": "Dataset",
-      "files": 2,
-      "excluded": 0,
-      "bytes": 165342,
-      "path": "records/23447609"
     },
     {
       "record_id": "23446655",
