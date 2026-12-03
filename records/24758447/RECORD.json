@@ -1,0 +1,57 @@
+{
+  "record_id": "24758447",
+  "doi": "10.5281/zenodo.24758447",
+  "concept_doi": "10.5281/zenodo.24758379",
+  "title": "The other side of tokenization, part two: what the hash could always do",
+  "description": "<p><strong>SQUIRL OS RESEARCH DISCLOSURE - READ FIRST.</strong> This record is part of the Squirrel OS research corpus and is part two of a series. All measurements are reported with their denominators and their limits. Where a result is a demonstration rather than a measurement, the record says so in the same sentence as the result.</p>\n<p><strong>Series.</strong> Part one is <em>The other side of tokenization</em>, DOI 10.5281/zenodo.24756791, concept DOI 10.5281/zenodo.24756790. That paper asked what anchoring proves and what custody proves, and concluded that a token transfers between strangers while a record proves between parties. This part takes the same question one layer down, to the document itself moved between two parties, and to the question that has to be answered before the first byte leaves.</p>\n<p><strong>What this paper reports.</strong> A fabricated protocol claimed that a cryptographic digest could rebuild the file it was taken from. That is impossible: SHA-256 maps every input to 256 bits, so the map is many-to-one and has no inverse, and 32 bytes cannot carry a 5,881,211-byte artifact. The paper states that impossibility as arithmetic, recovers the request underneath the claim, and reports the mechanism that answers it truthfully: a document is screened for what it claims before its bytes move, then split into 500 KB pieces, reassembled by index, and verified by the receiving side computing SHA-256 over the bytes it actually holds. Ten transport cases were run, of which eight verified byte for byte and two failed in the manner they were built to fail (one flipped byte gave DIGEST MISMATCH, one withheld piece gave REFUSED INCOMPLETE). Nine documents were run through the screen: five overstated what a record can do and were refused with zero bytes sent, three were honest and transferred and verified, and one honest sentence was refused as a disclosed cost of the rule set.</p>\n<p><strong>The findings the paper reports against itself.</strong> The screening rules as first deployed caught three of the five overstating documents. The two that escaped did so because the rules were written in the passive form (ownership is conveyed) while the documents were written in the active form (the seller hereby conveys ownership), and because one rule required the words no lawyer needed to be adjacent. Both were closed by widening the rules, and the paper reports the false refusal that widening costs. Separately, the first version of the transport harness filed a corrupted artifact under the name a deliverable would carry, caught by a check performed outside the harness rather than by the harness itself; that defect and its correction are reported rather than omitted.</p>\n<p><strong>What it does not report.</strong> Both ends of every transfer ran on one machine under one operator over the loopback interface, so this shows a mechanism and not an arm's-length transfer; no independent third party has received an artifact under this method. No adversarial network conditions were tested. The screen reads text and refuses misrepresentation, not falsehood: it cannot tell whether an asset exists or whether a party is honest. The pre-ingestion stage of the wider deterministic pipeline was not tested; the screen reported here is the transfer-time screen only. A token is not claimed to be unsafe, and this is not claimed to replace one.</p>\n<p><strong>Receipts.</strong> Every figure is a stored receipt from a run on 2 December 2026. Transport: ten cases, eight DIGEST VERIFIED and two designed failures, each verified case additionally compared against its original by a byte comparison performed outside the harness. Screening: nine documents, six refused at zero bytes (verified by asking the receiver to finalise a transfer that was never started), three passed and verified. Measured cost: base64 inflates the wire by 33.3 per cent, so a 5.88 MB artifact crosses as roughly 7.84 MB of encoded text. No chain activity was performed for this paper, and no chain was queried.</p>\n<p>No source code is published. The paper explains the method and the reasoning; the implementation is not disclosed.</p>",
+  "publication_date": "2026-12-02",
+  "resource_type": "publication",
+  "resource_type_title": "Preprint",
+  "version": "1.1",
+  "license": "cc-by-nc-nd-4.0",
+  "access_right": "open",
+  "creators": [
+    "Long, Leon Calvin, II"
+  ],
+  "keywords": [
+    "tokenization",
+    "real-world assets",
+    "peer-to-peer transfer",
+    "integrity verification",
+    "SHA-256",
+    "claim screening",
+    "records route",
+    "deterministic runtime",
+    "receipts",
+    "audit"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24756790",
+      "relation": "isPartOf",
+      "resource_type": "publication-article",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.24756791",
+      "relation": "continues",
+      "resource_type": "publication-article",
+      "scheme": "doi"
+    }
+  ],
+  "communities": [
+    null
+  ],
+  "zenodo_url": "https://zenodo.org/records/24758447",
+  "zenodo_modified": "2026-12-02T18:29:12.777786+00:00",
+  "mirrored_at": "2026-12-03T09:25:08Z",
+  "files": [
+    {
+      "key": "THE_OTHER_SIDE_OF_TOKENIZATION_PART_TWO_v1.1.md",
+      "filename": "THE_OTHER_SIDE_OF_TOKENIZATION_PART_TWO_v1.1.md",
+      "size": 25625,
+      "zenodo_checksum": "md5:e82224a9e778a6d92a02ff029e40ebf4",
+      "sha256": "8888f4a7b95776149d1b24ccddd28a0cfd0f5c97fcc80f1e153fb0d8b98476e6"
+    }
+  ]
+}

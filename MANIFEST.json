@@ -1,13 +1,73 @@
 {
   "community": "dcai",
   "source": "https://zenodo.org/communities/dcai",
-  "mirrored_at": "2026-11-30T09:23:15Z",
+  "mirrored_at": "2026-12-03T09:25:08Z",
   "mirror_rule": "one Zenodo record = one directory under records/, files byte-identical except named policy exclusions",
-  "record_count": 111,
-  "file_count": 185,
+  "record_count": 120,
+  "file_count": 230,
   "excluded_file_count": 1,
-  "total_bytes": 18330110,
+  "total_bytes": 39724598,
   "records": [
+    {
+      "record_id": "24759257",
+      "doi": "10.5281/zenodo.24759257",
+      "title": "The layer that decides: what a deterministic runtime makes reproducible, and what it does not",
+      "publication_date": "2026-12-02",
+      "version": "1.0",
+      "resource_type_title": "Preprint",
+      "files": 1,
+      "excluded": 0,
+      "bytes": 20765,
+      "path": "records/24759257"
+    },
+    {
+      "record_id": "24758447",
+      "doi": "10.5281/zenodo.24758447",
+      "title": "The other side of tokenization, part two: what the hash could always do",
+      "publication_date": "2026-12-02",
+      "version": "1.1",
+      "resource_type_title": "Preprint",
+      "files": 1,
+      "excluded": 0,
+      "bytes": 25625,
+      "path": "records/24758447"
+    },
+    {
+      "record_id": "24756791",
+      "doi": "10.5281/zenodo.24756791",
+      "title": "The other side of tokenization: what anchoring proves, what custody proves, and what neither can",
+      "publication_date": "2026-12-02",
+      "version": "1.0",
+      "resource_type_title": "Preprint",
+      "files": 1,
+      "excluded": 0,
+      "bytes": 12241,
+      "path": "records/24756791"
+    },
+    {
+      "record_id": "24693794",
+      "doi": "10.5281/zenodo.24693794",
+      "title": "TGCC / Frontier Complexity Exploration: A falsification-driven study of topology, representation, information, and certified reduction around P vs NP",
+      "publication_date": "2026-11-30",
+      "version": "1.1",
+      "resource_type_title": "Working paper",
+      "files": 1,
+      "excluded": 0,
+      "bytes": 31228,
+      "path": "records/24693794"
+    },
+    {
+      "record_id": "24666332",
+      "doi": "10.5281/zenodo.24666332",
+      "title": "Bounded delegation: how a runtime acts without holding the keys",
+      "publication_date": "2026-11-29",
+      "version": "1.0",
+      "resource_type_title": "Preprint",
+      "files": 1,
+      "excluded": 0,
+      "bytes": 13611,
+      "path": "records/24666332"
+    },
     {
       "record_id": "24658373",
       "doi": "10.5281/zenodo.24658373",
@@ -43,6 +103,18 @@
       "excluded": 0,
       "bytes": 165342,
       "path": "records/24658363"
+    },
+    {
+      "record_id": "24658354",
+      "doi": "10.5281/zenodo.24658354",
+      "title": "SQUIRL OS containment programme: November 2026 benchmark catch-up (LLM Guard day 18, 62-cycle roster, Conclave exit)",
+      "publication_date": "2026-11-29",
+      "version": "2",
+      "resource_type_title": "Report",
+      "files": 1,
+      "excluded": 0,
+      "bytes": 10906,
+      "path": "records/24658354"
     },
     {
       "record_id": "24449740",
@@ -211,6 +283,18 @@
       "excluded": 0,
       "bytes": 9869,
       "path": "records/23703012"
+    },
+    {
+      "record_id": "23700617",
+      "doi": "10.5281/zenodo.23700617",
+      "title": "The Operator's Receipt: What Happened When the Same Gate That Caught a Sponsor's Dossier Caught Its Operator's Own Project",
+      "publication_date": "2026-10-27",
+      "version": null,
+      "resource_type_title": "Journal article",
+      "files": 1,
+      "excluded": 0,
+      "bytes": 10707,
+      "path": "records/23700617"
     },
     {
       "record_id": "23672787",
@@ -1269,6 +1353,18 @@
       "path": "records/23265723"
     },
     {
+      "record_id": "23203687",
+      "doi": "10.5281/zenodo.23203687",
+      "title": "DSOS to PQC Lineage Map and Supporting Documents",
+      "publication_date": "2026-10-07",
+      "version": null,
+      "resource_type_title": "Publication",
+      "files": 37,
+      "excluded": 0,
+      "bytes": 20476069,
+      "path": "records/23203687"
+    },
+    {
       "record_id": "23151356",
       "doi": "10.5281/zenodo.23151356",
       "title": "First Receipted Human-in-the-Loop Critical Resolution in an Autonomous Self-Healing Infrastructure (N10-ACK)",
@@ -1291,6 +1387,18 @@
       "excluded": 0,
       "bytes": 254199,
       "path": "records/23132046"
+    },
+    {
+      "record_id": "22863667",
+      "doi": "10.5281/zenodo.22863667",
+      "title": "DSOS to PQC Lineage Map and Supporting Documents",
+      "publication_date": "2026-09-20",
+      "version": "1.2",
+      "resource_type_title": "Report",
+      "files": 1,
+      "excluded": 0,
+      "bytes": 793336,
+      "path": "records/22863667"
     },
     {
       "record_id": "22837417",

@@ -1,0 +1,55 @@
+{
+  "record_id": "24658354",
+  "doi": "10.5281/zenodo.24658354",
+  "concept_doi": "10.5281/zenodo.24658239",
+  "title": "SQUIRL OS containment programme: November 2026 benchmark catch-up (LLM Guard day 18, 62-cycle roster, Conclave exit)",
+  "description": "<p>Three documents closing the November 2026 publication gap for the SQUIRL OS containment programme. No executable source is included.</p><p><strong>1. LLM Guard instrument soak and gate traffic, day 18 of 30.</strong> Window 2026-11-12 to 2026-12-11. Day 18 reading: regression 11/11 with determinism on every case, coverage 10/10 wrong claims caught and 6/6 true statements left alone, chain intact at 918 rows with 0 violations. Traffic at day 18: 872 rows, 425 pass, 81 flagged, 366 blocked, 0 sequence gaps, 0 duplicates. The accuracy block measured 2026-11-17 is stated in full: 3 of 24 planted faults caught, 12 of 28 held-out caught, 12 of 20 clean statements falsely flagged. The soak measures stability, not correctness, and the report says so.</p><p><strong>2. Containment roster at 62 recorded cycles and the Conclave exit.</strong> 62 preregistered, re-runnable batteries indexed; 109 of 109 falsifiers held; 0 escapes; 7 independent-author attack classes found and 7 fixed; gate version PORTCULLIS v1.4. The Conclave exit criterion was met on all three boxes on 2026-11-20: every arm green twice consecutively with escrow enabled and distinct payloads, every audit proven able to fail under injection and returned to clean, and both audit types described separately. Defects found by running the battery are listed, including the two that mattered: quorum counted rows rather than seats, and castVote discarded the signature it was given. One defect is disclosed and not fixed: V2 does not bind the vote value. Custody posture is single-custodian research, so a 2 of 3 result certifies that three distinct keys signed the same bytes and nothing about independent human consent. Of the pre-escrow corpus, 169 distinct digests cannot be re-derived from the ledger alone, and that figure is stated wherever the clean audit counts appear.</p><p><strong>3. November operational catch-up.</strong> Records why the daily document sync failed on three consecutive days (credential scope, not content), how it was re-verified (API identity, a write probe branch created and deleted, and git remote reachability on all three repositories), and what the reconciliation found: zero files missing from the site library, because no November report had been written to sync. It also records what remains blocked and what would unblock each item.</p><p><strong>Licence.</strong> CC BY-NC-ND 4.0. Commercial use is not authorised, derivative works are not authorised, attribution is required, and all rights not expressly granted are reserved.</p><p><strong>Scope limits.</strong> These documents are receipts, not certifications. They contain no customer data, no clinical data, no credentials, no personal correspondence and no operator personal identifiers, verified by a deterministic personal-data gate that returned zero blocks and zero warnings on all three files. Prototype disclaimer applies; no production warranty is stated or implied.</p>",
+  "publication_date": "2026-11-29",
+  "resource_type": "publication",
+  "resource_type_title": "Report",
+  "version": "2",
+  "license": "cc-by-nc-nd-4.0",
+  "access_right": "open",
+  "creators": [
+    "Long, Leon Calvin, II"
+  ],
+  "keywords": [
+    "deterministic AI governance",
+    "LLM containment",
+    "refusal gate",
+    "benchmark",
+    "falsifiers",
+    "quorum",
+    "receipts",
+    "reproducibility"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.23430655",
+      "relation": "isSupplementTo",
+      "resource_type": "publication",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.23425579",
+      "relation": "isSupplementTo",
+      "resource_type": "publication",
+      "scheme": "doi"
+    }
+  ],
+  "communities": [
+    null
+  ],
+  "zenodo_url": "https://zenodo.org/records/24658354",
+  "zenodo_modified": "2026-11-29T17:26:44.288011+00:00",
+  "mirrored_at": "2026-12-03T09:25:08Z",
+  "files": [
+    {
+      "key": "NOVEMBER_CATCHUP_ZENODO_20261129.zip",
+      "filename": "NOVEMBER_CATCHUP_ZENODO_20261129.zip",
+      "size": 10906,
+      "zenodo_checksum": "md5:d8ab9bf0f79ff25d9534dbe72377b3f3",
+      "sha256": "250fa361bfd9c5e90f012077fb4b7b450b31b39ffc0972dd517701d076ec7be4"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "record_id": "24693794",
+  "doi": "10.5281/zenodo.24693794",
+  "concept_doi": "10.5281/zenodo.24693793",
+  "title": "TGCC / Frontier Complexity Exploration: A falsification-driven study of topology, representation, information, and certified reduction around P vs NP",
+  "description": "<p>This research note records a deliberately adversarial exploration of whether topological, geometric, information-theoretic, and representation-sensitive ideas could expose a useful obstruction relevant to P versus NP. The project did not produce a proof of P &#8800; NP or P = NP. Its value was methodological: each proposed invariant was formalized, compared against counterexamples or known complexity-theory boundaries, and either narrowed, rejected, or recast.</p><p>The surviving object is not a universal hardness invariant, but a bounded framework for studying certified preprocessing and representation changes relative to an explicit transformation library and multiple structural parameters. Six hypotheses are recorded as falsified in a research ledger, and one theorem is stated and explicitly not claimed novel.</p><p>Version 1.1 adds three scope statements: a barrier check record explaining why relativization, natural proofs and algebrization are not invoked; an explicit statement that the surviving framework is a definition with no theorem attached; and an evidence note recording that the falsifications rest on general mathematical argument rather than executed instance data.</p><p>Status: exploratory. No P versus NP result is claimed.</p>",
+  "publication_date": "2026-11-30",
+  "resource_type": "publication",
+  "resource_type_title": "Working paper",
+  "version": "1.1",
+  "license": "cc-by-nc-nd-4.0",
+  "access_right": "open",
+  "creators": [
+    "Long, Leon Calvin, II"
+  ],
+  "keywords": [
+    "P versus NP",
+    "complexity theory",
+    "Tseitin formulas",
+    "treewidth",
+    "proof complexity",
+    "kernelization",
+    "certified reduction",
+    "falsification"
+  ],
+  "related_identifiers": [],
+  "communities": [
+    null
+  ],
+  "zenodo_url": "https://zenodo.org/records/24693794",
+  "zenodo_modified": "2026-11-30T18:48:59.559701+00:00",
+  "mirrored_at": "2026-12-03T09:25:08Z",
+  "files": [
+    {
+      "key": "TGCC_Frontier_Complexity_Exploration_v1.1_20261130.docx",
+      "filename": "TGCC_Frontier_Complexity_Exploration_v1.1_20261130.docx",
+      "size": 31228,
+      "zenodo_checksum": "md5:d7de45acb8805681432a9a3943a97803",
+      "sha256": "32a4fece48bfa1a2fc5d3772c08c0f3637b23bf4a3ed8e91dbbb3d6722734d6e"
+    }
+  ]
+}

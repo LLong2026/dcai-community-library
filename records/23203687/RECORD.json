@@ -1,0 +1,345 @@
+{
+  "record_id": "23203687",
+  "doi": "10.5281/zenodo.23203687",
+  "concept_doi": "10.5281/zenodo.21796593",
+  "title": "DSOS to PQC Lineage Map and Supporting Documents",
+  "description": "<p><strong>SQUIRL OS RESEARCH DISCLOSURE — READ FIRST</strong>: This record is part of an open-book, AI-assisted research program published under an audit-and-correction doctrine. Every record is audited; errors are corrected only through disclosed, versioned amendments (original versions preserved in the version history). Audit ledger and correction receipts: <a href=\"https://github.com/LLong2026/squirrel-os-lindy-test\">github.com/LLong2026/squirrel-os-lindy-test</a>. This material is a prototype, provided for educational and research purposes only; it is not intended for production use, commercial deployment, or safety-critical environments.</p><p><strong>Purpose Statement:</strong> This document establishes and formalizes the continuous intellectual lineage from Universal Crypto Bridge (UCB) through Deterministic Symmetric Operating System Science (DSOS) and its derived frameworks, culminating in Deterministic Quantum-Resilient Cryptographic Operations (DQCO) and Post-Quantum Cryptography (PQC) alignment. It serves as a citable provenance record.</p> Version note (September 2026): author attribution corrected in the references (placeholder 'L. (Author)' replaced with Leon Calvin Long, II). No other content changed.<p><strong>AI USE AND REVIEW DISCLOSURE:</strong> This work was produced with AI assistance and has been strenuously human-reviewed and corrected. Quantitative claims are either verified against the public receipted record (incident ledgers, USPTO filing receipts, benchmark runs) or explicitly labeled as projections. All corrections and amendments are disclosed openly via Zenodo version history and the public transparency ledger. The work stands public and honest, open-book.</p>\n<p><strong>Public receipts:</strong> append-only work ledger and determinism-test preregistrations — Lindy test receipts: <a href=\"https://github.com/LLong2026/squirrel-os-lindy-test\">github.com/LLong2026/squirrel-os-lindy-test</a> | Horsemen benchmark preregistrations: <a href=\"https://github.com/LLong2026/four-horsemen\">github.com/LLong2026/four-horsemen</a></p>",
+  "publication_date": "2026-10-07",
+  "resource_type": "publication",
+  "resource_type_title": "Publication",
+  "version": null,
+  "license": "cc-by-nc-nd-4.0",
+  "access_right": "open",
+  "creators": [
+    "Long, Leon Calvin, II"
+  ],
+  "keywords": [
+    "Kolmogorov–Shannon Bridge  Kolmogorov complexity  Shannon entropy  Determinism Axiom  information-theoretic duality  complexity-bounded systems  entropy-bounded governance  constructive proof-tree governance  formal derivation chain  axiomatic systems science",
+    "Deterministic Substrate  deterministic symmetric operating system  DSOS Science  bijective state management  proof-tree mechanism  deterministic verifiability  stateless cryptographic routing  OS-level formal governance  symmetric OS state  zero-trust by derivation",
+    "Tri-Space Architecture  Deterministic Space  Probabilistic Space  Quantum Space  D-to-Q bridge  quantum-resilient systems  quantum-state-invariant governance  post-quantum cryptography  NIST PQC alignment  deterministic quantum-resilient cryptographic operations (DQCO)"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "U.S. Patent Application No. 19/693,343",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-patent",
+      "scheme": "handle"
+    },
+    {
+      "identifier": "U.S. Patent Application No. 64/081,911",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-patent",
+      "scheme": "handle"
+    },
+    {
+      "identifier": "U.S. Patent Application No. 64/082,606",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-patent",
+      "scheme": "handle"
+    },
+    {
+      "identifier": "U.S. Patent Application No. 64/081,490",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-patent",
+      "scheme": "handle"
+    },
+    {
+      "identifier": "U.S. Patent Application No. 64/094,360",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-patent",
+      "scheme": "handle"
+    },
+    {
+      "identifier": "U.S. Patent Application No. 64/114,746",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-patent",
+      "scheme": "handle"
+    },
+    {
+      "identifier": "https://github.com/LLong2026/squirrel-os-lindy-test",
+      "relation": "isSupplementTo",
+      "resource_type": "software",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/LLong2026/four-horsemen",
+      "relation": "isSupplementTo",
+      "resource_type": "software",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.5281/zenodo.23462705",
+      "relation": "cites",
+      "resource_type": "dataset",
+      "scheme": "doi"
+    }
+  ],
+  "communities": [
+    null,
+    null
+  ],
+  "zenodo_url": "https://zenodo.org/records/23203687",
+  "zenodo_modified": "2026-11-21T07:18:22.838406+00:00",
+  "mirrored_at": "2026-12-03T09:25:08Z",
+  "files": [
+    {
+      "key": "Substrate_Layer_Whitepaper_ISO_20022_Deterministic_Lifecycle_Engine.pdf",
+      "filename": "Substrate_Layer_Whitepaper_ISO_20022_Deterministic_Lifecycle_Engine.pdf",
+      "size": 344959,
+      "zenodo_checksum": "md5:0d261d692defe10b77a01dd069940485",
+      "sha256": "e5ca7d42448320388a5bb0cd8a47595310fbd04f6d2a41b3e455c9112944db58"
+    },
+    {
+      "key": "Canonical_Tokenization_A_New_Architecture_for_Trustless_Document_Permanence.pdf",
+      "filename": "Canonical_Tokenization_A_New_Architecture_for_Trustless_Document_Permanence.pdf",
+      "size": 238418,
+      "zenodo_checksum": "md5:182fc60a282f1c4604a11c26e0bf0152",
+      "sha256": "40b80fd946ac28a748c7258889e8c5aef0d1bffa1f4bc44d1cd43afb5c0ec6b5"
+    },
+    {
+      "key": "Agentic_Orchestration_Architecture_-_White_Paper_v2.0_1.pdf",
+      "filename": "Agentic_Orchestration_Architecture_-_White_Paper_v2.0_1.pdf",
+      "size": 619989,
+      "zenodo_checksum": "md5:4680e6ac990fdbe076c026cf0ac0d82e",
+      "sha256": "c6f66566856751e9cbb8cff92754dfe9ec469e0221f2d4c203a64f307ddde2e3"
+    },
+    {
+      "key": "Unified_Field_Equation_for_Seed_Computing_Whitepaper.pdf",
+      "filename": "Unified_Field_Equation_for_Seed_Computing_Whitepaper.pdf",
+      "size": 356085,
+      "zenodo_checksum": "md5:65fa6af9345b98f79752fb96dd6e6bb7",
+      "sha256": "581857714f2e3fffd5a1212eecf30ab1821ffebb800097ab41ee14943b4c1f4b"
+    },
+    {
+      "key": "Jasper_OS_Developer_Guide.pdf",
+      "filename": "Jasper_OS_Developer_Guide.pdf",
+      "size": 720432,
+      "zenodo_checksum": "md5:be2821a34fedcfc9282d2b20dcda86c5",
+      "sha256": "5f7c7f9fd2410bbecf3c30368354b78950f0e3ef3da588b583d52ddb9fdc5e7e"
+    },
+    {
+      "key": "READ_FIRST_DISCLAIMER.pdf",
+      "filename": "READ_FIRST_DISCLAIMER.pdf",
+      "size": 1940,
+      "zenodo_checksum": "md5:a655ca07975d4c03b7bb6ddde0ec279c",
+      "sha256": "bdc47a5b36e39b54770927594c10b78c228d4cce80b57792f19f3c4711cf0fc9"
+    },
+    {
+      "key": "Taproot__Ordinal_Commitment_Specification_Universal_Bridge.pdf",
+      "filename": "Taproot__Ordinal_Commitment_Specification_Universal_Bridge.pdf",
+      "size": 809559,
+      "zenodo_checksum": "md5:78c8adda09fef254e202a5f228cad8bd",
+      "sha256": "1aebd59da1987ecdd44145faf42e7bd90b64a7e9116065e6c125198015ef0be3"
+    },
+    {
+      "key": "DSOS_Science_Unified_Regulatory_Alignment_Document.pdf",
+      "filename": "DSOS_Science_Unified_Regulatory_Alignment_Document.pdf",
+      "size": 598337,
+      "zenodo_checksum": "md5:60ba32bbda908bee4c3f29dab5beb9f7",
+      "sha256": "54cd569348077ef8b3a7c90f1cc7701ffa13de94c5700203a64d95852562e8d6"
+    },
+    {
+      "key": "ThreadZero_Truth_Model_Specification.pdf",
+      "filename": "ThreadZero_Truth_Model_Specification.pdf",
+      "size": 459285,
+      "zenodo_checksum": "md5:1db404a7fddfb1589b81bd62a6d7330f",
+      "sha256": "fa3cd4b9b982bf3404112d8cdd0789f5d9292144c8c6b8691529bd392407e6e2"
+    },
+    {
+      "key": "ClockChain_-_A_Deterministic_Behavioral_Ledger_for_Agent_Identity_Anchoring_and_Auditability.pdf",
+      "filename": "ClockChain_-_A_Deterministic_Behavioral_Ledger_for_Agent_Identity_Anchoring_and_Auditability.pdf",
+      "size": 372202,
+      "zenodo_checksum": "md5:22141bd80212f6d8737361f9c7fba821",
+      "sha256": "ebbc4901cef7ba92f3c6f898c46e96df0f1b890d847ee62da6dfffa3a24b572f"
+    },
+    {
+      "key": "Teleportation_Engine_Whitepaper.pdf",
+      "filename": "Teleportation_Engine_Whitepaper.pdf",
+      "size": 190956,
+      "zenodo_checksum": "md5:a9564f81afc236fe58cde4757969a3da",
+      "sha256": "5f4172606cec5b2b2636a98c9e8d1ff7c99b0007d463082f38c6e49cb502a574"
+    },
+    {
+      "key": "DSOS_Science_The_Complete_Textbook.pdf",
+      "filename": "DSOS_Science_The_Complete_Textbook.pdf",
+      "size": 1516470,
+      "zenodo_checksum": "md5:8226ca53d5809f02194e1b55b58c62ff",
+      "sha256": "defdab31d62e9de90a55414498f3d84889242672da265a6c570fdb7b0f5d2f9e"
+    },
+    {
+      "key": "Universal_Bridge_URIB_Developer_Onboarding_Guide.pdf",
+      "filename": "Universal_Bridge_URIB_Developer_Onboarding_Guide.pdf",
+      "size": 755352,
+      "zenodo_checksum": "md5:9608e5e188ecc88718b6865c9c5a572a",
+      "sha256": "8ca03370b8213f612b7fe46879377c9a2fd5259354423fd53b625356af645dc8"
+    },
+    {
+      "key": "Complete_JasperOS_HOW-TO_Manual_.pdf",
+      "filename": "Complete_JasperOS_HOW-TO_Manual_.pdf",
+      "size": 736096,
+      "zenodo_checksum": "md5:40a13159c2bbec437dbe9c0b12130bae",
+      "sha256": "3856d396e6f22e0246f04c3493ffe8667501bdbfffc3935c0db0cc6a528ebbe8"
+    },
+    {
+      "key": "SYSTEM_AND_METHOD_FOR_DETERMINISTIC_CROSS-LEDGER_DATA_STATE_ANCHORING.pdf",
+      "filename": "SYSTEM_AND_METHOD_FOR_DETERMINISTIC_CROSS-LEDGER_DATA_STATE_ANCHORING.pdf",
+      "size": 677286,
+      "zenodo_checksum": "md5:7aecdd6c2fbb5f9e04de0ea0206c9b32",
+      "sha256": "21bbcde765c294dac425610bb5ab7c76b0fcd7a6611b879f5f0b3135466166ff"
+    },
+    {
+      "key": "Aurora_Runtime_Whitepaper.pdf",
+      "filename": "Aurora_Runtime_Whitepaper.pdf",
+      "size": 513525,
+      "zenodo_checksum": "md5:ba1ad113e80a76f5b57f5845eef83a56",
+      "sha256": "6d9abdb9a7f85836a020c41dde0075df508d8b840d52f94e4d59542ca60718b5"
+    },
+    {
+      "key": "Jasper_Agentic_Orchestration_Architecture_Whitepaper_v1.0.pdf",
+      "filename": "Jasper_Agentic_Orchestration_Architecture_Whitepaper_v1.0.pdf",
+      "size": 428172,
+      "zenodo_checksum": "md5:eff587be961c2663573d7c8bb309c42e",
+      "sha256": "cf4d796cfabf20189bad134570413dea019045514db6eceadef3f5b2d520a99a"
+    },
+    {
+      "key": "URIB_Canonical_Tokenization_Specification.pdf",
+      "filename": "URIB_Canonical_Tokenization_Specification.pdf",
+      "size": 841716,
+      "zenodo_checksum": "md5:4a76cb57089b451028d18c47e1cd760d",
+      "sha256": "dbbb78768fd57752f4377a9643231faa84ea821080679ada3af4ee688ea2360d"
+    },
+    {
+      "key": "Semantic_Tokenization_for_Financial_Infrastructure_A_Foundational_Framework.pdf",
+      "filename": "Semantic_Tokenization_for_Financial_Infrastructure_A_Foundational_Framework.pdf",
+      "size": 288262,
+      "zenodo_checksum": "md5:7790e31f4710dfe8ad40dc9b7b3588e1",
+      "sha256": "3629d500b8bffa284c664d2ae245eae132993a0805dcd8241b9fa7da76c58cf9"
+    },
+    {
+      "key": "Jasper_OS_Quantum_Upgrade_Method_Master_CIP.pdf",
+      "filename": "Jasper_OS_Quantum_Upgrade_Method_Master_CIP.pdf",
+      "size": 591623,
+      "zenodo_checksum": "md5:236b5e50e3a9c8c923a5d77b841aaae2",
+      "sha256": "5791f2652d634036af80bf336940a65df121de7d9fe8888ea782488bd125bd48"
+    },
+    {
+      "key": "Universal_Bridge_Deterministic_Interoperability_Across_Seed-Origin_Systems_and_Computational_Routing_Engines.pdf",
+      "filename": "Universal_Bridge_Deterministic_Interoperability_Across_Seed-Origin_Systems_and_Computational_Routing_Engines.pdf",
+      "size": 378089,
+      "zenodo_checksum": "md5:7b6c56e2e77549ea3370b9a40eaabc9c",
+      "sha256": "8e7b938989d37b3655c9fc23aca41b714913d22b00fa59538c9a7c6332aa6e15"
+    },
+    {
+      "key": "Seed_Computing_Master_Architecture_Document.pdf",
+      "filename": "Seed_Computing_Master_Architecture_Document.pdf",
+      "size": 693355,
+      "zenodo_checksum": "md5:6612628e29e0a557995a2e75e082b319",
+      "sha256": "b4419fdea30054e8d0d57590ed459ce6a3391825b5968afc55e132446ea753e6"
+    },
+    {
+      "key": "XRP_-_XLM_Bridge_-_SeedParity_CrossChain_Identity_and_Reconstruction_System.pdf",
+      "filename": "XRP_-_XLM_Bridge_-_SeedParity_CrossChain_Identity_and_Reconstruction_System.pdf",
+      "size": 109678,
+      "zenodo_checksum": "md5:feda52bdec51be294d4858f96dcfc843",
+      "sha256": "614cfa02c35ea7d997a1b23d389c3d157d1637a32c34a03d5c2b779fbd06d2b6"
+    },
+    {
+      "key": "Deterministic_Quantum-Resilient_Cryptographic_Operations_A_Formal_DSOS_Discipline.pdf",
+      "filename": "Deterministic_Quantum-Resilient_Cryptographic_Operations_A_Formal_DSOS_Discipline.pdf",
+      "size": 476455,
+      "zenodo_checksum": "md5:b7f662adb5091ade870cc5cba51b1f25",
+      "sha256": "cd328bf391a3a9342271d2fde6de924777b67c53f65d72bbc6096f3eee5c6cb9"
+    },
+    {
+      "key": "URIB_Settlement_Flow_Specification.pdf",
+      "filename": "URIB_Settlement_Flow_Specification.pdf",
+      "size": 858800,
+      "zenodo_checksum": "md5:258e3deacbbcdf8f0fa902a346157967",
+      "sha256": "1120378f0967e2bcac127b38b49712d07ac7efe57e110b64040763bb22ce6d05"
+    },
+    {
+      "key": "Backend_Settlement_Architecture_Institutional_Tokenization_Post-Trade_Infrastructure_and_Multi-Rail_Orchestration.pdf",
+      "filename": "Backend_Settlement_Architecture_Institutional_Tokenization_Post-Trade_Infrastructure_and_Multi-Rail_Orchestration.pdf",
+      "size": 607791,
+      "zenodo_checksum": "md5:cfb84b9f561e5aa7f99470ac84c89c6e",
+      "sha256": "428ca079529b1c2e2f22c49d63924de1cd44ce3845b81aa7a9f68f035c775af7"
+    },
+    {
+      "key": "Cloaking_Protocol_Whitepaper.pdf",
+      "filename": "Cloaking_Protocol_Whitepaper.pdf",
+      "size": 805161,
+      "zenodo_checksum": "md5:2fbafdd5dcc5786131d7ed701bad97d9",
+      "sha256": "074f591052fa93ca3c98684068d6cbab80f4908a59aea478a66ab22156175eac"
+    },
+    {
+      "key": "Universal_Scribe_Platform_Agnostic_Identity__Anchoring_Layer.pdf",
+      "filename": "Universal_Scribe_Platform_Agnostic_Identity__Anchoring_Layer.pdf",
+      "size": 217892,
+      "zenodo_checksum": "md5:46dc5795cbdca2423438043c3305b85b",
+      "sha256": "20e471b45f91184258410e9794efc62788229014911e537a3e981d81a000d491"
+    },
+    {
+      "key": "Universal_Bridge_Math_Set_Technical_Reference.pdf",
+      "filename": "Universal_Bridge_Math_Set_Technical_Reference.pdf",
+      "size": 612305,
+      "zenodo_checksum": "md5:ee46a48f6b147f60ad66fc962a40718e",
+      "sha256": "c4ce9eee39260d38801d03c3af306397099d26eb6ded5a54fecd25da74a9ac2d"
+    },
+    {
+      "key": "Squirrel_OS_Ecosystem_Industry_Technical_Paper_1.pdf",
+      "filename": "Squirrel_OS_Ecosystem_Industry_Technical_Paper_1.pdf",
+      "size": 496328,
+      "zenodo_checksum": "md5:e28ad4d170a3d5494a16ea30c0fdd70b",
+      "sha256": "891c5762979d80f4619624d499959341e672019708574e9b11d1233cf397a3f6"
+    },
+    {
+      "key": "URIB_Rail_Integration_Manual_Universal_Bridge_Engineering_Handbook.pdf",
+      "filename": "URIB_Rail_Integration_Manual_Universal_Bridge_Engineering_Handbook.pdf",
+      "size": 959523,
+      "zenodo_checksum": "md5:5c30c1436634b8b5a6cfed945994aeb9",
+      "sha256": "465588674d09cf10d0584c73519c07123d238b125312c8de3203732621de4ed0"
+    },
+    {
+      "key": "URIB_Canonical_Architecture_Master_Specification.pdf",
+      "filename": "URIB_Canonical_Architecture_Master_Specification.pdf",
+      "size": 911175,
+      "zenodo_checksum": "md5:ba6f1dfa86dcaad464d616e08c541024",
+      "sha256": "7d80096bd2f941b49c5021b1f9766e3b9f38da7606fc8c1fb53fe9ccd08baf32"
+    },
+    {
+      "key": "Gabriel_-_Archangel-Class_Ecosystem_Orchestration_in_Self-Healing_Settlement_Operating_Systems.pdf",
+      "filename": "Gabriel_-_Archangel-Class_Ecosystem_Orchestration_in_Self-Healing_Settlement_Operating_Systems.pdf",
+      "size": 152809,
+      "zenodo_checksum": "md5:ec098ccd472134f73a1e44427da2deb4",
+      "sha256": "8efc8337c395fe82e8f0fa0f21ece6f457cc6720b01f724c4ef01f6de3e3dace"
+    },
+    {
+      "key": "DSOS_to_PQC_Lineage_Map_Leon_Calvin_Long_II.pdf",
+      "filename": "DSOS_to_PQC_Lineage_Map_Leon_Calvin_Long_II.pdf",
+      "size": 691975,
+      "zenodo_checksum": "md5:09bc54a73ed3a8fd69eff2c4328785ad",
+      "sha256": "515ca81a497af1ccb2f18fb2cbcfec8d7973216170ff9cdc0048f7fd790e5bf6"
+    },
+    {
+      "key": "Jasper_Agentic_Orchestration_Architecture_Whitepaper_v1.0_3.pdf",
+      "filename": "Jasper_Agentic_Orchestration_Architecture_Whitepaper_v1.0_3.pdf",
+      "size": 428172,
+      "zenodo_checksum": "md5:13bb6c1b4fac8367140fc18ba5525bf4",
+      "sha256": "08e7cd8704f7686bca53329418bc3d19a486b357c012dca8a4fa1773123987cb"
+    },
+    {
+      "key": "Sequential_Ordinal_Targeting.pdf",
+      "filename": "Sequential_Ordinal_Targeting.pdf",
+      "size": 213502,
+      "zenodo_checksum": "md5:b378f531023020ff62af85dc0cc912e6",
+      "sha256": "4544922f8758086ead95a695afaf7ac7f1b8e0b61c5d3ba9968679f7e1e6ca94"
+    },
+    {
+      "key": "URIB_Canonical_Architecture_Stack_Seven_Primitives.pdf",
+      "filename": "URIB_Canonical_Architecture_Stack_Seven_Primitives.pdf",
+      "size": 802395,
+      "zenodo_checksum": "md5:ffb1134ba1ba5e8a56de53ab6c69613b",
+      "sha256": "2244724fdd885ef0ad487cded5f80d72efc60d7ac4781ef8b7cfbf93813898a5"
+    }
+  ]
+}

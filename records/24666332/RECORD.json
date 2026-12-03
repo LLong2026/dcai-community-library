@@ -1,0 +1,44 @@
+{
+  "record_id": "24666332",
+  "doi": "10.5281/zenodo.24666332",
+  "concept_doi": "10.5281/zenodo.24666331",
+  "title": "Bounded delegation: how a runtime acts without holding the keys",
+  "description": "<p><strong>SQUIRL OS RESEARCH DISCLOSURE — READ FIRST.</strong> This record is part of the Squirrel OS research corpus. All measurements are reported with their denominators and their limits. Where a result is a development set, an unverifiable corpus, or a single-custodian artefact, the record says so in the same sentence as the result. The companion ledger is the public GitHub repository four-horsemen-public.</p>\n<p>A system that asks a human to sign every autonomous act does not get a secure system. It gets a system that either stops working or quietly routes around its own control. A system that lets the runtime sign everything gets the opposite failure: a quorum on paper and one process behind it.</p>\n<p>This paper describes a third arrangement and reports what it does and does not buy. Acts are split by what they can change. Routine acts, which are additive or reversible and whose record is the point, may be delegated to the runtime under a grant bounded by scope, a total count, a per-day cap and a date. Consequential acts, which change the system's own rules, its identities or its public surface, are never delegable and require a human quorum. The grant is refused at issue time if it names a consequential class, so a signature cannot be stretched into one.</p>\n<p>The paper also reports a defect in that design, found at the moment it started to matter. The required number of delegating seats was computed and printed in every response, and never compared by any branch. A run holding one usable grant passed a bar whose own response said two. It was invisible for exactly as long as the bar was one, because then the printed number and the enforced number agreed by coincidence.</p>\n<p>The general lesson is short: a threshold that is reported but never compared is a claim, not a control. It belongs to the same family as a quorum that counts vote rows instead of distinct seats, and a vote function that verifies a signature and then discards it. In each case the system reports the check it was supposed to have performed.</p>\n<p>Two limits are stated here rather than buried, because both bear on how the result should be read. A two-of-three crossing certifies agreement about bytes and nothing about truth. And the custody posture is single-custodian research: one operator holds all three seat private keys, so a crossing certifies that one person drove three seat identities over the same bytes, not that three independent people consented.</p>",
+  "publication_date": "2026-11-29",
+  "resource_type": "publication",
+  "resource_type_title": "Preprint",
+  "version": "1.0",
+  "license": "cc-by-nc-nd-4.0",
+  "access_right": "open",
+  "creators": [
+    "Long, Leon Calvin, II"
+  ],
+  "keywords": [
+    "AI safety",
+    "governance",
+    "delegated authority",
+    "post-quantum",
+    "ML-DSA-87",
+    "FIPS 204",
+    "audit",
+    "fail-closed",
+    "determinism",
+    "receipts"
+  ],
+  "related_identifiers": [],
+  "communities": [
+    null
+  ],
+  "zenodo_url": "https://zenodo.org/records/24666332",
+  "zenodo_modified": "2026-11-30T00:18:16.129226+00:00",
+  "mirrored_at": "2026-12-03T09:25:08Z",
+  "files": [
+    {
+      "key": "BOUNDED_DELEGATION_20261129.md",
+      "filename": "BOUNDED_DELEGATION_20261129.md",
+      "size": 13611,
+      "zenodo_checksum": "md5:59c6a9ba1772766ec8a1ae17a1e072f0",
+      "sha256": "bf1230842fc4142a9e8b537280b060351f8ef25ec2bac578bbc034a90d2fba47"
+    }
+  ]
+}

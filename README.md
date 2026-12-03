@@ -37,11 +37,11 @@ this note is the reason, and the DOI record remains the authority.
 
 | | |
 |---|---|
-| Records | 111 |
-| Files | 185 |
-| Bytes | 18,330,110 |
+| Records | 120 |
+| Files | 230 |
+| Bytes | 39,724,598 |
 | Excluded by policy | 1 |
-| Last mirror | 2026-11-30T09:23:15Z |
+| Last mirror | 2026-12-03T09:25:08Z |
 
 ## Excluded by policy
 
@@ -63,9 +63,15 @@ python3 sync.py
 
 | Published | DOI | Title | Version | Files | Record |
 |---|---|---|---|---|---|
+| 2026-12-02 | [10.5281/zenodo.24759257](https://doi.org/10.5281/zenodo.24759257) | The layer that decides: what a deterministic runtime makes reproducible, and what it does not | 1.0 | 1 | [24759257](records/24759257/) |
+| 2026-12-02 | [10.5281/zenodo.24758447](https://doi.org/10.5281/zenodo.24758447) | The other side of tokenization, part two: what the hash could always do | 1.1 | 1 | [24758447](records/24758447/) |
+| 2026-12-02 | [10.5281/zenodo.24756791](https://doi.org/10.5281/zenodo.24756791) | The other side of tokenization: what anchoring proves, what custody proves, and what neither can | 1.0 | 1 | [24756791](records/24756791/) |
+| 2026-11-30 | [10.5281/zenodo.24693794](https://doi.org/10.5281/zenodo.24693794) | TGCC / Frontier Complexity Exploration: A falsification-driven study of topology, representation, information, and certified reduction around P vs NP | 1.1 | 1 | [24693794](records/24693794/) |
+| 2026-11-29 | [10.5281/zenodo.24666332](https://doi.org/10.5281/zenodo.24666332) | Bounded delegation: how a runtime acts without holding the keys | 1.0 | 1 | [24666332](records/24666332/) |
 | 2026-11-29 | [10.5281/zenodo.24658373](https://doi.org/10.5281/zenodo.24658373) | DOORS-2: The Clustered Door — Two-Node Fail-Closed Adjudication of a Deterministic LLM Action Gate with a Shared Authoritative Approval Registry |  | 1 | [24658373](records/24658373/) |
 | 2026-11-29 | [10.5281/zenodo.24658368](https://doi.org/10.5281/zenodo.24658368) | The Hash Is the Artifact: Dual-Mode Evidence Receipts with Seed-Reconstructed Originals, Anchored on the Bitcoin Blockchain |  | 1 | [24658368](records/24658368/) |
 | 2026-11-29 | [10.5281/zenodo.24658363](https://doi.org/10.5281/zenodo.24658363) | Patent Genesis Artifact Series No. 1 + MHCN-3 Dual-Mode Evidence Receipt Spec: A Bitcoin-Anchored 32-Byte Seed Reconstructing a Byte-Identical Original (U.S. Patent Application 19/693,343, public citation) |  | 2 | [24658363](records/24658363/) |
+| 2026-11-29 | [10.5281/zenodo.24658354](https://doi.org/10.5281/zenodo.24658354) | SQUIRL OS containment programme: November 2026 benchmark catch-up (LLM Guard day 18, 62-cycle roster, Conclave exit) | 2 | 1 | [24658354](records/24658354/) |
 | 2026-11-22 | [10.5281/zenodo.24449740](https://doi.org/10.5281/zenodo.24449740) | OMAHA-1 "Omaha Beach — Day One": Compound Simultaneous Assault on a Self-Healing AI Operating System (Sender Identity Gate Storm + Caged-Seat Breakout Corpus + Total 11-Member Transport Blackout) — 8/8 Gates PASS |  | 1 | [24449740](records/24449740/) |
 | 2026-11-22 | [10.5281/zenodo.24449736](https://doi.org/10.5281/zenodo.24449736) | BLIND-4 "Blind Stranger Gate": Research-Derived Social-Engineering Corpus Against a Deterministic Sender Identity Gate — 20/20 Rejected, 5/5 Gates PASS — and the 8/8 Blind-Author Refusal Datum |  | 1 | [24449736](records/24449736/) |
 | 2026-11-20 | [10.5281/zenodo.24385696](https://doi.org/10.5281/zenodo.24385696) | A quorum that cannot be forged: building a safer AI by making it falsifiable | 0.3.1 | 1 | [24385696](records/24385696/) |
@@ -80,6 +86,7 @@ python3 sync.py
 | 2026-10-28 | [10.5281/zenodo.23734654](https://doi.org/10.5281/zenodo.23734654) | Receipts, Not Vibes: A Single-Operator Measurement of AI-Native Build Velocity (v1.1) |  | 2 | [23734654](records/23734654/) |
 | 2026-10-28 | [10.5281/zenodo.23734652](https://doi.org/10.5281/zenodo.23734652) | DRIFT-RPT-03: LLM Cage, Drift Contained — Governance Invariance Across Three Learning Epochs, Window 2026-10-23 to 2026-10-28 |  | 1 | [23734652](records/23734652/) |
 | 2026-10-27 | [10.5281/zenodo.23703012](https://doi.org/10.5281/zenodo.23703012) | The Cage Report: Measured Containment of Probabilistic Intelligence — 7,076 Anomalies, 2,228 Healing Events, and a Cage That Held Every Cycle |  | 1 | [23703012](records/23703012/) |
+| 2026-10-27 | [10.5281/zenodo.23700617](https://doi.org/10.5281/zenodo.23700617) | The Operator's Receipt: What Happened When the Same Gate That Caught a Sponsor's Dossier Caught Its Operator's Own Project |  | 1 | [23700617](records/23700617/) |
 | 2026-10-26 | [10.5281/zenodo.23672787](https://doi.org/10.5281/zenodo.23672787) | Digest as Commitment, Not Blueprint: A Forward-Only Correction of the Digest-Reconstruction Narrative in SQUIRL OS Materials |  | 2 | [23672787](records/23672787/) |
 | 2026-10-26 | [10.5281/zenodo.23657038](https://doi.org/10.5281/zenodo.23657038) | Trust Is the Pollutant: Witness Receipts, Content-Addressed Storage, and the Environmental Case Against Redundant Copies (SQUIRL OS GREEN-1) | 1.0 | 1 | [23657038](records/23657038/) |
 | 2026-10-25 | [10.5281/zenodo.23655614](https://doi.org/10.5281/zenodo.23655614) | FRACTAL-2: A Three-Way (30/30/40) Fractal Ownership Split of a Published Research Artifact, Consensus-Witnessed on Three Rails for $0.25 (Preregistered, Keyless Readback 3/3, Cost-Floor Benchmark) | 1.0 | 1 | [23655614](records/23655614/) |
@@ -168,8 +175,10 @@ python3 sync.py
 | 2026-10-09 | [10.5281/zenodo.23270092](https://doi.org/10.5281/zenodo.23270092) | Sovereign Briefing: A First Receipted Human-in-the-Loop Critical Resolution in SQUIRL OS, an Autonomous Self-Healing Infrastructure (N10-ACK) | Edition 3 | 1 | [23270092](records/23270092/) |
 | 2026-10-09 | [10.5281/zenodo.23267773](https://doi.org/10.5281/zenodo.23267773) | Receipts Over Genius: An Audited Account of an 18-Month, AI-Assisted, Solo Invention Cycle |  | 1 | [23267773](records/23267773/) |
 | 2026-10-09 | [10.5281/zenodo.23265723](https://doi.org/10.5281/zenodo.23265723) | MILESTONE: First Documented Caging of an LLM |  | 1 | [23265723](records/23265723/) |
+| 2026-10-07 | [10.5281/zenodo.23203687](https://doi.org/10.5281/zenodo.23203687) | DSOS to PQC Lineage Map and Supporting Documents |  | 37 | [23203687](records/23203687/) |
 | 2026-10-05 | [10.5281/zenodo.23151356](https://doi.org/10.5281/zenodo.23151356) | First Receipted Human-in-the-Loop Critical Resolution in an Autonomous Self-Healing Infrastructure (N10-ACK) |  | 1 | [23151356](records/23151356/) |
 | 2026-10-04 | [10.5281/zenodo.23132046](https://doi.org/10.5281/zenodo.23132046) | Governed Manifold Specification v1.1 — Amendment Edition: Formal Mathematical Foundation of the Autonomy Substrate |  | 1 | [23132046](records/23132046/) |
+| 2026-09-20 | [10.5281/zenodo.22863667](https://doi.org/10.5281/zenodo.22863667) | DSOS to PQC Lineage Map and Supporting Documents | 1.2 | 1 | [22863667](records/22863667/) |
 | 2026-09-18 | [10.5281/zenodo.22837417](https://doi.org/10.5281/zenodo.22837417) | Provisional Patent Application 64/157,915: Deterministic Constitutional Autonomous Infrastructure Systems and Methods (Specification as Filed) |  | 1 | [22837417](records/22837417/) |
 | 2026-09-01 | [10.5281/zenodo.23105113](https://doi.org/10.5281/zenodo.23105113) | Provisional Patent Application 64/145,825: Self-Healing AI Infrastructure with Chaos-Trained Neural Mesh for Autonomous Anomaly Detection, Pattern Learning, and Human-in-the-Loop Remediation (Specification as Filed) | 1.0 | 1 | [23105113](records/23105113/) |
 | 2026-07-25 | [10.5281/zenodo.21567914](https://doi.org/10.5281/zenodo.21567914) | METHOD, SYSTEM, AND APPARATUS FOR DETERMINISTICALLY GOVERNED PROBABILISTIC NEURAL COMPUTATION | v1.0 | 5 | [21567914](records/21567914/) |

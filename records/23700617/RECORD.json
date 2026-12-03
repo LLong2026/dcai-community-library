@@ -1,0 +1,44 @@
+{
+  "record_id": "23700617",
+  "doi": "10.5281/zenodo.23700617",
+  "concept_doi": "10.5281/zenodo.23700616",
+  "title": "The Operator's Receipt: What Happened When the Same Gate That Caught a Sponsor's Dossier Caught Its Operator's Own Project",
+  "description": "<p>A containment-evidence case study and companion to <em>Project SOLACE: A Sponsor's Receipt</em> (DOI 10.5281/zenodo.23463568).</p><p>In October 2026, a sponsor's AI-generated research dossier failed a deterministic gate machine 0/6 (one embedded number 1,849x above physics) and was rebuilt honestly at 6/6. This document records the same pattern from the other seat: an operator turning his own project's corpus to the same gate and finding a fabrication from the pre-runtime era — the claim that a 32-byte SHA-256 digest could 'dehydrate' and reconstruct source data — embedded in three internal design documents for approximately two years.</p><p>The case documents the catch (a corpus-wide audit of 54 working documents, a public digest-correction addendum, vaulted evidence, vendor termination), the survival of the core commitment-and-verification architecture after the fabrication's removal, and the conversion: the runtime implemented the fabrication's promise honestly as the Witness Courier v2.0 transfer protocol — chunked lossless transport, sender-side digest commitment via crypto.subtle SHA-256, and a receiver-side re-hash that renders a DIGEST VERIFIED / DIGEST MISMATCH verdict on every transfer.</p><p>The generalized finding: pre-runtime fabrications are not defeated by better prompts or sharper suspicion, but by architectures in which claims must become commitments before they can become history.</p><p>Prototype disclaimer: this software and its descriptions are provided for educational and research purposes only. It is not intended for production use, commercial deployment, or safety-critical environments. All systems are experimental and may contain defects.</p>",
+  "publication_date": "2026-10-27",
+  "resource_type": "publication",
+  "resource_type_title": "Journal article",
+  "version": null,
+  "license": "cc-by-nc-nd-4.0",
+  "access_right": "open",
+  "creators": [
+    "Long, Leon Calvin, II"
+  ],
+  "keywords": [
+    "AI fabrication",
+    "LLM hallucination",
+    "deterministic verification",
+    "SHA-256",
+    "witness architecture",
+    "containment",
+    "receipts",
+    "trust infrastructure",
+    "SQUIRL OS"
+  ],
+  "related_identifiers": [],
+  "communities": [
+    null,
+    null
+  ],
+  "zenodo_url": "https://zenodo.org/records/23700617",
+  "zenodo_modified": "2026-11-21T07:11:24.328691+00:00",
+  "mirrored_at": "2026-12-03T09:25:08Z",
+  "files": [
+    {
+      "key": "OPERATORS_RECEIPT_CASE_v1.0.md",
+      "filename": "OPERATORS_RECEIPT_CASE_v1.0.md",
+      "size": 10707,
+      "zenodo_checksum": "md5:a3732ad8c269eeb0ef91af68f8ea0121",
+      "sha256": "9d6d96161133d79207b4c098d9abda2e576a2d686f0a526908878f233b3d8186"
+    }
+  ]
+}

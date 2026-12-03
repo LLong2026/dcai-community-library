@@ -1,0 +1,44 @@
+{
+  "record_id": "24756791",
+  "doi": "10.5281/zenodo.24756791",
+  "concept_doi": "10.5281/zenodo.24756790",
+  "title": "The other side of tokenization: what anchoring proves, what custody proves, and what neither can",
+  "description": "<p><strong>SQUIRL OS RESEARCH DISCLOSURE - READ FIRST.</strong> This record is part of the Squirrel OS research corpus. All measurements are reported with their denominators and their limits. Where a result is a demonstration rather than a measurement, the record says so in the same sentence as the result.</p>\n<p><strong>What this paper reports.</strong> Cryptocurrency answered how fast value can move. It did not answer whether the thing that moved was true. This paper separates the two mechanisms that answer the second question: an anchor, which fixes a point in time, and custody, which fixes who authorised what. Neither requires a token. A worked case is reported in which a 20 per cent fraction of a paper's satoshi-denominated ownership was transferred while the artifact itself never moved, with the document's digest carried in the transfer envelope so that the transfer and the thing transferred are provably the same object rather than two stories about each other.</p>\n<p><strong>The two routes.</strong> A records route, in which a holder keeps evidence of existence, a register of who holds what, and an auditable chain of transfers. A commercial route, in which anyone monetising the asset or offering participation in it takes the regulated path, with the record as the staging artifact that a regulated wrapper wraps. The record confers no entitlement, creates no queue position, and gives no right to a future instrument.</p>\n<p><strong>What it does not report.</strong> Both wallets in the demonstration were controlled by one operator, so this shows a mechanism and not an arm's-length transfer; no independent third party has received a fractional claim under this method. The custody mapping from key to person is asserted by key identifier and not established, and one of three holders is unnamed in the record. An anchor is not a title. Anchoring makes alteration detectable by anyone who does not recompute the whole chain, which is most alteration and not all. Nothing here was tested against a regulator.</p>\n<p><strong>Receipts.</strong> Every transaction identifier in the paper is a stored fact from October 2026, recorded in ledger entry 0305 of the four-horsemen ledger. The milestone stamp digest is 15fd391e2ed27f90e0c0a7ca8de56222446f99d921b1627457ea892402047ce1 under envelope 0x11, committed across three independent networks and read back byte-exact. Its evidence bundle carries sha256 3622f09d59cdd96cc9db39dd2d4b746b9ff161f05c05c161ffb71c7b83b4d4a6 and was published as DOI 10.5281/zenodo.23581044. No new chain activity was performed for this paper.</p>\n<p>No source code is published. The paper explains the method and the reasoning; the implementation is not disclosed.</p>",
+  "publication_date": "2026-12-02",
+  "resource_type": "publication",
+  "resource_type_title": "Preprint",
+  "version": "1.0",
+  "license": "cc-by-nc-nd-4.0",
+  "access_right": "open",
+  "creators": [
+    "Long, Leon Calvin, II"
+  ],
+  "keywords": [
+    "anchoring",
+    "tokenization",
+    "real-world assets",
+    "ownership",
+    "custody",
+    "receipts",
+    "evidence",
+    "Merkle root",
+    "post-quantum",
+    "audit"
+  ],
+  "related_identifiers": [],
+  "communities": [
+    null
+  ],
+  "zenodo_url": "https://zenodo.org/records/24756791",
+  "zenodo_modified": "2026-12-02T17:13:04.726783+00:00",
+  "mirrored_at": "2026-12-03T09:25:08Z",
+  "files": [
+    {
+      "key": "THE_OTHER_SIDE_OF_TOKENIZATION_v1.0.md",
+      "filename": "THE_OTHER_SIDE_OF_TOKENIZATION_v1.0.md",
+      "size": 12241,
+      "zenodo_checksum": "md5:ea4f8112572e8a872fdfcc6cba5a4f57",
+      "sha256": "034840b124ca1253a0837524e4f4fcc47c5b5c61d246e170be689cdf932eeeea"
+    }
+  ]
+}
