@@ -1,0 +1,57 @@
+{
+  "record_id": "24802700",
+  "doi": "10.5281/zenodo.24802700",
+  "concept_doi": "10.5281/zenodo.24759256",
+  "title": "The layer that decides: what a deterministic runtime makes reproducible, and what it does not",
+  "description": "<p><strong>Companion paper to \"The other side of tokenization, part two\" (DOI 10.5281/zenodo.24758447).</strong> That paper argued that a receipt is worth what a stranger can re-run, and that a probabilistic model cannot supply a verdict that survives being re-run. It left the runtime undescribed. This record describes it.</p><p>The runtime separates a proposing layer from a deciding layer. The proposing layer is probabilistic and replaceable. The deciding layer is a deterministic program that returns the same verdict from the same bytes, on any machine, without the model present. What is deterministic is the boundary at which a candidate becomes a decision, not the system in its entirety.</p><p><strong>Reported here:</strong> the first end-to-end run of all eight stages in a single pass, on 2 December 2026, seven cases, one of which carried a real fault from a model's proposal through repair to a verified arrival. Four demonstrations follow. Identical verdicts under two vendor labels on byte-identical text, at ledger positions 1899 to 1902. A reproduction kit that returns 42 of 42 verdicts from outside the application, with no credentials and no network call to the operator. A rule change from cage/6 to cage/7 measured before and after on a fixed probe set, with false refusals on true statements falling from 7 of 10 to 1 of 10 while the catch rate on self-contradicting statements did not move. And a refusal that precedes the act, proved by the receiver answering that no such transfer existed, so zero bytes arrived because zero bytes were sent.</p><p><strong>Reported against itself:</strong> the same run found three defects, all now closed. The gate released a dimensional contradiction when an adverb sat between a predicate and its quantity, so \"the table weighs precisely three metres\" passed. The gate flagged every dated document, because calendar dates were not classified as temporal literals. The document screen missed standard conveyancing boilerplate, so \"conveys to the buyer all right, title, and interest\" walked through. Each is reported with the before and after, and each fix carries an acceptance test that proves both directions, including the honest paths that had to keep passing.</p><p><strong>Scope and limits, load-bearing:</strong> a pass is not a truth. The gate reads form, not world, and a false statement whose numbers agree with themselves will pass. Determinism is not correctness: a rule applied identically to every input is reproducible whether or not the rule is right. Both ends of the transfer ran over loopback on one machine under one operator, so nothing here is arm's length and no counterparty received anything. No independent third party has reproduced the kit. No chain was read or written, and all mainnet blockchain work remains frozen under the standing freeze. The claims here concern reproducibility and internal consistency, not factual truth, enforceability, or independence.</p><p>Every figure is a stored ledger row, a stored receipt, or a dated measurement. No code is included in this deposit: the method is described, and the implementation is not published.</p><p><em>Two-key curation: drafted and vetted by the system, published on the owner's explicit GO (chat authorization, 2026-12-02).</em></p>",
+  "publication_date": "2026-12-03",
+  "resource_type": "publication",
+  "resource_type_title": "Preprint",
+  "version": "1.1",
+  "license": "cc-by-nc-nd-4.0",
+  "access_right": "open",
+  "creators": [
+    "Long, Leon Calvin, II"
+  ],
+  "keywords": [
+    "deterministic runtime",
+    "reproducibility",
+    "claim verification",
+    "LLM gate",
+    "receipts",
+    "audit",
+    "pre-ingestion",
+    "byte-verified transfer",
+    "internal consistency",
+    "AI safety"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24758447",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-article",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.24756791",
+      "relation": "references",
+      "resource_type": "publication-article",
+      "scheme": "doi"
+    }
+  ],
+  "communities": [
+    null
+  ],
+  "zenodo_url": "https://zenodo.org/records/24802700",
+  "zenodo_modified": "2026-12-03T23:04:20.330241+00:00",
+  "mirrored_at": "2026-12-04T09:22:24Z",
+  "files": [
+    {
+      "key": "DETERMINISTIC_RUNTIME_v1.1.md",
+      "filename": "DETERMINISTIC_RUNTIME_v1.1.md",
+      "size": 22423,
+      "zenodo_checksum": "md5:b65d43ef9fd382636f483b5c9ee9bdbe",
+      "sha256": "bae687ce5ef94aa4d63b77013fbfc9e329a352dcfbe2e1bdd23ec71ec93f8652"
+    }
+  ]
+}

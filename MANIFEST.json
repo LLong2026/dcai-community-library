@@ -1,24 +1,24 @@
 {
   "community": "dcai",
   "source": "https://zenodo.org/communities/dcai",
-  "mirrored_at": "2026-12-03T09:25:08Z",
+  "mirrored_at": "2026-12-04T09:22:24Z",
   "mirror_rule": "one Zenodo record = one directory under records/, files byte-identical except named policy exclusions",
   "record_count": 120,
   "file_count": 230,
   "excluded_file_count": 1,
-  "total_bytes": 39724598,
+  "total_bytes": 39726256,
   "records": [
     {
-      "record_id": "24759257",
-      "doi": "10.5281/zenodo.24759257",
+      "record_id": "24802700",
+      "doi": "10.5281/zenodo.24802700",
       "title": "The layer that decides: what a deterministic runtime makes reproducible, and what it does not",
-      "publication_date": "2026-12-02",
-      "version": "1.0",
+      "publication_date": "2026-12-03",
+      "version": "1.1",
       "resource_type_title": "Preprint",
       "files": 1,
       "excluded": 0,
-      "bytes": 20765,
-      "path": "records/24759257"
+      "bytes": 22423,
+      "path": "records/24802700"
     },
     {
       "record_id": "24758447",
