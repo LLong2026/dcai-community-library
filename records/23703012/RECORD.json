@@ -26,11 +26,12 @@
   ],
   "related_identifiers": [],
   "communities": [
+    null,
     null
   ],
   "zenodo_url": "https://zenodo.org/records/23703012",
   "zenodo_modified": "2026-11-21T07:11:20.933382+00:00",
-  "mirrored_at": "2026-11-21T23:48:14Z",
+  "mirrored_at": "2026-12-07T09:20:45Z",
   "files": [
     {
       "key": "CAGING_TELEMETRY_REPORT_v1.0.md",
