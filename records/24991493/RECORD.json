@@ -1,0 +1,44 @@
+{
+  "record_id": "24991493",
+  "doi": "10.5281/zenodo.24991493",
+  "concept_doi": "10.5281/zenodo.24991461",
+  "title": "Amendment: the seats are separate, and what separation buys",
+  "description": "<p><strong>SQUIRL OS RESEARCH DISCLOSURE - READ FIRST.</strong> This record is part of the Squirrel OS research corpus. All measurements are reported with their denominators and their limits. Where a result is a demonstration rather than a measurement, the record says so in the same sentence as the result.</p><p><strong>What this note reports.</strong> An amendment to two published papers on one point of fact: who holds the Conclave seat keys. <em>The Testari Project</em> and <em>Bounded delegation</em> both state the seats in terms the record no longer supports. The registry now shows C1 attested by operator 1 with both other seats as witnesses, C2 attested by operator 2, and C3 operator-held with its human holder unnamed, all closed on 3 December 2026, with each grant signed by its own seat key, scoped from the text its holder signed, active to 2027-02-25 and bounded at 400 acts. One fact sits outside the registry and travels with it: the 4 December record states that a holder emailed both private halves to the operator's own mailbox, which makes C1 operator-custodied in fact whatever its attestation says. The registry is a floor on custody, never a measurement of it.</p><p>The note then states what separation of keys actually buys, because the amended papers did not claim the benefit: a single half is one signature and never a quorum; the blast radius of a compromise is one seat, with revocation operating per seat as the revoked C3 grant in the record shows; a disputed crossing narrows to two named seats; a flipped key byte, a substituted key, an edited enrolment and an un-enrolled seat are each refused at one seat and not the others; scope is delegated from the holder-signed text rather than assumed; enrolment cannot happen without both witnesses; and a seat can change hands without re-issuing the system, which is what makes delivery of an instance possible at all.</p><p><strong>What it does not claim.</strong> Separate keys are not separate people. Custody is not a field, so no artifact records who holds a private half and the attestations are documents rather than controls. C1 is contested in fact. A pair including C3 is not independent, because one of its two signers is the operator. A 2-of-3 certifies agreement about bytes, not truth. Crossings produced before the 2026-11-29 split were made while one principal held all three keys and the single_custodian_research label governs them. No outside party has run a set neither side has seen. Prototype, no production warranty.</p><p>The deposited bytes of both amended papers are unchanged, because a published copy cannot be recalled. This note is read alongside them, not instead of them.</p>",
+  "publication_date": "2026-12-08",
+  "resource_type": "publication",
+  "resource_type_title": "Other",
+  "version": "1.1",
+  "license": "cc-by-nc-nd-4.0",
+  "access_right": "open",
+  "creators": [
+    "Long, Leon Calvin"
+  ],
+  "keywords": [],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24846537",
+      "relation": "isSupplementTo",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.24666331",
+      "relation": "isSupplementTo",
+      "scheme": "doi"
+    }
+  ],
+  "communities": [
+    null
+  ],
+  "zenodo_url": "https://zenodo.org/records/24991493",
+  "zenodo_modified": "2026-12-09T02:44:16.346506+00:00",
+  "mirrored_at": "2026-12-09T02:44:24Z",
+  "files": [
+    {
+      "key": "amendment-seats-are-separate.md",
+      "filename": "amendment-seats-are-separate.md",
+      "size": 9531,
+      "zenodo_checksum": "md5:2370cff2e9d9ffb2613f4cbb73c44026",
+      "sha256": "467fe248be24fac81a5fcfcdb4157c6e3ec9e5454506d15b4a52ccedef0a4951"
+    }
+  ]
+}
