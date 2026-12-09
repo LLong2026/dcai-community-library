@@ -1,13 +1,25 @@
 {
   "community": "dcai",
   "source": "https://zenodo.org/communities/dcai",
-  "mirrored_at": "2026-12-04T09:22:24Z",
+  "mirrored_at": "2026-12-09T02:42:58Z",
   "mirror_rule": "one Zenodo record = one directory under records/, files byte-identical except named policy exclusions",
-  "record_count": 120,
-  "file_count": 230,
+  "record_count": 121,
+  "file_count": 231,
   "excluded_file_count": 1,
-  "total_bytes": 39726256,
+  "total_bytes": 39735523,
   "records": [
+    {
+      "record_id": "24991462",
+      "doi": "10.5281/zenodo.24991462",
+      "title": "Amendment: the seats are separate, and what separation buys",
+      "publication_date": "2026-12-08",
+      "version": "1.0",
+      "resource_type_title": "Other",
+      "files": 1,
+      "excluded": 0,
+      "bytes": 9267,
+      "path": "records/24991462"
+    },
     {
       "record_id": "24802700",
       "doi": "10.5281/zenodo.24802700",

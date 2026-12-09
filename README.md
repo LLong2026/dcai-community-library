@@ -37,11 +37,11 @@ this note is the reason, and the DOI record remains the authority.
 
 | | |
 |---|---|
-| Records | 120 |
-| Files | 230 |
-| Bytes | 39,726,256 |
+| Records | 121 |
+| Files | 231 |
+| Bytes | 39,735,523 |
 | Excluded by policy | 1 |
-| Last mirror | 2026-12-04T09:22:24Z |
+| Last mirror | 2026-12-09T02:42:58Z |
 
 ## Excluded by policy
 
@@ -63,6 +63,7 @@ python3 sync.py
 
 | Published | DOI | Title | Version | Files | Record |
 |---|---|---|---|---|---|
+| 2026-12-08 | [10.5281/zenodo.24991462](https://doi.org/10.5281/zenodo.24991462) | Amendment: the seats are separate, and what separation buys | 1.0 | 1 | [24991462](records/24991462/) |
 | 2026-12-03 | [10.5281/zenodo.24802700](https://doi.org/10.5281/zenodo.24802700) | The layer that decides: what a deterministic runtime makes reproducible, and what it does not | 1.1 | 1 | [24802700](records/24802700/) |
 | 2026-12-02 | [10.5281/zenodo.24758447](https://doi.org/10.5281/zenodo.24758447) | The other side of tokenization, part two: what the hash could always do | 1.1 | 1 | [24758447](records/24758447/) |
 | 2026-12-02 | [10.5281/zenodo.24756791](https://doi.org/10.5281/zenodo.24756791) | The other side of tokenization: what anchoring proves, what custody proves, and what neither can | 1.0 | 1 | [24756791](records/24756791/) |
