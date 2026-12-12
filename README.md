@@ -37,11 +37,11 @@ this note is the reason, and the DOI record remains the authority.
 
 | | |
 |---|---|
-| Records | 121 |
-| Files | 231 |
-| Bytes | 39,735,787 |
+| Records | 122 |
+| Files | 235 |
+| Bytes | 41,596,023 |
 | Excluded by policy | 1 |
-| Last mirror | 2026-12-09T02:44:24Z |
+| Last mirror | 2026-12-12T09:22:44Z |
 
 ## Excluded by policy
 
@@ -63,6 +63,7 @@ python3 sync.py
 
 | Published | DOI | Title | Version | Files | Record |
 |---|---|---|---|---|---|
+| 2026-12-11 | [10.5281/zenodo.25101848](https://doi.org/10.5281/zenodo.25101848) | The model proposes, the gate decides: dispatch-layer authorization and its receipts | 1.1 | 4 | [25101848](records/25101848/) |
 | 2026-12-08 | [10.5281/zenodo.24991493](https://doi.org/10.5281/zenodo.24991493) | Amendment: the seats are separate, and what separation buys | 1.1 | 1 | [24991493](records/24991493/) |
 | 2026-12-03 | [10.5281/zenodo.24802700](https://doi.org/10.5281/zenodo.24802700) | The layer that decides: what a deterministic runtime makes reproducible, and what it does not | 1.1 | 1 | [24802700](records/24802700/) |
 | 2026-12-02 | [10.5281/zenodo.24758447](https://doi.org/10.5281/zenodo.24758447) | The other side of tokenization, part two: what the hash could always do | 1.1 | 1 | [24758447](records/24758447/) |

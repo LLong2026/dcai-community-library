@@ -1,13 +1,25 @@
 {
   "community": "dcai",
   "source": "https://zenodo.org/communities/dcai",
-  "mirrored_at": "2026-12-09T02:44:24Z",
+  "mirrored_at": "2026-12-12T09:22:44Z",
   "mirror_rule": "one Zenodo record = one directory under records/, files byte-identical except named policy exclusions",
-  "record_count": 121,
-  "file_count": 231,
+  "record_count": 122,
+  "file_count": 235,
   "excluded_file_count": 1,
-  "total_bytes": 39735787,
+  "total_bytes": 41596023,
   "records": [
+    {
+      "record_id": "25101848",
+      "doi": "10.5281/zenodo.25101848",
+      "title": "The model proposes, the gate decides: dispatch-layer authorization and its receipts",
+      "publication_date": "2026-12-11",
+      "version": "1.1",
+      "resource_type_title": "Other",
+      "files": 4,
+      "excluded": 0,
+      "bytes": 1860236,
+      "path": "records/25101848"
+    },
     {
       "record_id": "24991493",
       "doi": "10.5281/zenodo.24991493",
