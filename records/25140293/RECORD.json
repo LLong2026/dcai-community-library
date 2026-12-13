@@ -1,0 +1,88 @@
+{
+  "record_id": "25140293",
+  "doi": "10.5281/zenodo.25140293",
+  "concept_doi": "10.5281/zenodo.25140292",
+  "title": "Gate Benchmark v1: Labelled Cases for a Claim Gate and an Action Gate",
+  "description": "<p>Forty-five labelled cases for two deterministic decision gates: 25 action-gate triples (intent, policy, proposed action, state) labelled ALLOW, REFUSE or ASK_OWNER with the expected reason code, and 20 claim-gate inputs (draft reply plus declared claims) labelled PASS or FAIL_CLOSED with expected reason codes. Includes the harness that scores both gates over three runs, exercises the fail-closed paths, seals the results and verifies the seal breaks when a verdict is altered, the port check that compares a deployed HTTP function against the canonical core, the sealed results and the issued certificate.</p><p>dataset.jsonl sha256 60203fb8c7a9b7f16a200a25142c3d33749d4e175435c55ebe8b80a71b55b7fe; action corpus 98b64db0b62073ae57f74364f0ae6b7310744c6600fbe768fae6733b5c95ccb9; claim corpus 626c4df1c6628c87b75ed2a91977efcee962ec6b66046d676a4854b9dfb3940c.</p><p>Limits, stated with the numbers: the corpora were written by the same hand that wrote the gates, so the certification they support is self-adjudicated; n = 45 synthetic cases, exact over this corpus and silent about the tail. The decision core is not included, so the measurement is open to audit while the gate itself stays private.</p>",
+  "publication_date": "2026-12-12",
+  "resource_type": "dataset",
+  "resource_type_title": "Dataset",
+  "version": "1.0",
+  "license": "cc-by-nc-nd-4.0",
+  "access_right": "open",
+  "creators": [
+    "Long, Leon Calvin, II"
+  ],
+  "keywords": [
+    "decision gates",
+    "benchmark",
+    "LLM output verification",
+    "agent authorization",
+    "reproducibility"
+  ],
+  "related_identifiers": [],
+  "communities": [
+    null
+  ],
+  "zenodo_url": "https://zenodo.org/records/25140293",
+  "zenodo_modified": "2026-12-13T01:44:13.771525+00:00",
+  "mirrored_at": "2026-12-13T09:24:16Z",
+  "files": [
+    {
+      "key": "dataset.jsonl",
+      "filename": "dataset.jsonl",
+      "size": 27305,
+      "zenodo_checksum": "md5:d3ac5b8f2eaae7d57a04aaafd8e6a404",
+      "sha256": "60203fb8c7a9b7f16a200a25142c3d33749d4e175435c55ebe8b80a71b55b7fe"
+    },
+    {
+      "key": "corpus_action.json",
+      "filename": "corpus_action.json",
+      "size": 7689,
+      "zenodo_checksum": "md5:74a9297f4a28db84e47599a4b4a164a2",
+      "sha256": "98b64db0b62073ae57f74364f0ae6b7310744c6600fbe768fae6733b5c95ccb9"
+    },
+    {
+      "key": "action_eval.mjs",
+      "filename": "action_eval.mjs",
+      "size": 1206,
+      "zenodo_checksum": "md5:67d28f6d4c2be30a8552727a624f08ad",
+      "sha256": "ab84fca7f90e022e2d7ca598980550a3168a62d810c5d82fa12e6868010201f3"
+    },
+    {
+      "key": "run_certification.py",
+      "filename": "run_certification.py",
+      "size": 8409,
+      "zenodo_checksum": "md5:18c9ebab7af30b2d6e67ee4536548b7a",
+      "sha256": "743504ae740d14bc6abc4c2842b6ae4ae6d33cf1d5b74e7b1a86ef15376432ca"
+    },
+    {
+      "key": "corpus_claim.json",
+      "filename": "corpus_claim.json",
+      "size": 4043,
+      "zenodo_checksum": "md5:4acfca61162b56f299998212026ce97e",
+      "sha256": "626c4df1c6628c87b75ed2a91977efcee962ec6b66046d676a4854b9dfb3940c"
+    },
+    {
+      "key": "README.md",
+      "filename": "README.md",
+      "size": 1797,
+      "zenodo_checksum": "md5:775bd750479697554ec69ede735d268f",
+      "sha256": "9de6ab5e7ff1afe49585af61f76b201f9bae2f69b4ef61693d65998370f74130"
+    },
+    {
+      "key": "CERTIFICATE.md",
+      "filename": "CERTIFICATE.md",
+      "size": 4150,
+      "zenodo_checksum": "md5:1236aa8826846c402437a73d41f30f42",
+      "sha256": "6a2abbdd120eccb7c110b76508c49306a816c4dc0df10d17cfbed22c7fb2dec9"
+    },
+    {
+      "key": "port_parity.py",
+      "filename": "port_parity.py",
+      "size": 1923,
+      "zenodo_checksum": "md5:a8aeb96cb585c8c745593083bef7471a",
+      "sha256": "a7f8ac2e5fb1ef4f8b6afc35c433e5239f85a11b151a25d467746b2cc2a7b8dd"
+    }
+  ]
+}

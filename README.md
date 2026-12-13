@@ -37,11 +37,11 @@ this note is the reason, and the DOI record remains the authority.
 
 | | |
 |---|---|
-| Records | 122 |
-| Files | 235 |
-| Bytes | 41,596,023 |
+| Records | 125 |
+| Files | 247 |
+| Bytes | 41,855,669 |
 | Excluded by policy | 1 |
-| Last mirror | 2026-12-12T09:22:44Z |
+| Last mirror | 2026-12-13T09:24:16Z |
 
 ## Excluded by policy
 
@@ -63,6 +63,9 @@ python3 sync.py
 
 | Published | DOI | Title | Version | Files | Record |
 |---|---|---|---|---|---|
+| 2026-12-12 | [10.5281/zenodo.25140296](https://doi.org/10.5281/zenodo.25140296) | Certification by Measurement: A Gate for Claims and a Gate for Actions | 1.0 | 2 | [25140296](records/25140296/) |
+| 2026-12-12 | [10.5281/zenodo.25140293](https://doi.org/10.5281/zenodo.25140293) | Gate Benchmark v1: Labelled Cases for a Claim Gate and an Action Gate | 1.0 | 8 | [25140293](records/25140293/) |
+| 2026-12-11 | [10.5281/zenodo.25108975](https://doi.org/10.5281/zenodo.25108975) | A Single Core, Four Directions: Deterministic Decisions for Outbound Claims, Outbound Actions, Inbound Content, and Quorum Signatures | 1.0 | 2 | [25108975](records/25108975/) |
 | 2026-12-11 | [10.5281/zenodo.25101848](https://doi.org/10.5281/zenodo.25101848) | The model proposes, the gate decides: dispatch-layer authorization and its receipts | 1.1 | 4 | [25101848](records/25101848/) |
 | 2026-12-08 | [10.5281/zenodo.24991493](https://doi.org/10.5281/zenodo.24991493) | Amendment: the seats are separate, and what separation buys | 1.1 | 1 | [24991493](records/24991493/) |
 | 2026-12-03 | [10.5281/zenodo.24802700](https://doi.org/10.5281/zenodo.24802700) | The layer that decides: what a deterministic runtime makes reproducible, and what it does not | 1.1 | 1 | [24802700](records/24802700/) |

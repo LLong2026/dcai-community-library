@@ -1,13 +1,49 @@
 {
   "community": "dcai",
   "source": "https://zenodo.org/communities/dcai",
-  "mirrored_at": "2026-12-12T09:22:44Z",
+  "mirrored_at": "2026-12-13T09:24:16Z",
   "mirror_rule": "one Zenodo record = one directory under records/, files byte-identical except named policy exclusions",
-  "record_count": 122,
-  "file_count": 235,
+  "record_count": 125,
+  "file_count": 247,
   "excluded_file_count": 1,
-  "total_bytes": 41596023,
+  "total_bytes": 41855669,
   "records": [
+    {
+      "record_id": "25140296",
+      "doi": "10.5281/zenodo.25140296",
+      "title": "Certification by Measurement: A Gate for Claims and a Gate for Actions",
+      "publication_date": "2026-12-12",
+      "version": "1.0",
+      "resource_type_title": "Preprint",
+      "files": 2,
+      "excluded": 0,
+      "bytes": 54056,
+      "path": "records/25140296"
+    },
+    {
+      "record_id": "25140293",
+      "doi": "10.5281/zenodo.25140293",
+      "title": "Gate Benchmark v1: Labelled Cases for a Claim Gate and an Action Gate",
+      "publication_date": "2026-12-12",
+      "version": "1.0",
+      "resource_type_title": "Dataset",
+      "files": 8,
+      "excluded": 0,
+      "bytes": 56522,
+      "path": "records/25140293"
+    },
+    {
+      "record_id": "25108975",
+      "doi": "10.5281/zenodo.25108975",
+      "title": "A Single Core, Four Directions: Deterministic Decisions for Outbound Claims, Outbound Actions, Inbound Content, and Quorum Signatures",
+      "publication_date": "2026-12-11",
+      "version": "1.0",
+      "resource_type_title": "Other",
+      "files": 2,
+      "excluded": 0,
+      "bytes": 149068,
+      "path": "records/25108975"
+    },
     {
       "record_id": "25101848",
       "doi": "10.5281/zenodo.25101848",

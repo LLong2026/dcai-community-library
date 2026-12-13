@@ -1,0 +1,66 @@
+{
+  "record_id": "25140296",
+  "doi": "10.5281/zenodo.25140296",
+  "concept_doi": "10.5281/zenodo.25140295",
+  "title": "Certification by Measurement: A Gate for Claims and a Gate for Actions",
+  "description": "<p>A gate that decides whether a model's output may proceed is usually argued for, rarely measured. This paper reports a certification of two such gates by measurement rather than assertion: a claim gate that judges the figures in a reply against declared sources, and an action gate that judges a proposed browser action against an owner's intent and a policy. Against labelled corpora of 25 action cases and 20 claim cases, both gates returned every expected verdict and every expected reason code, with zero false allows and zero false refusals, byte-identical across three runs, failing closed on malformed input, and with an evidence bundle whose seal breaks if a single verdict is altered. The first run also found a real defect: a card security code carried in a browser autofill token was allowed through, because the credential rule matched field names rather than autofill semantics. The fix moved the action core to a new hash-versioned release. The wider claim is modest and, we argue, the useful one: certification of this kind is cheap enough to run before every release, and its most valuable output is the defect it finds on the first run.</p><p>The certification is self-adjudicated: the corpora were written by the same hand that wrote the gates, no outside party has run an unseen set, and n = 45 synthetic cases.</p>",
+  "publication_date": "2026-12-12",
+  "resource_type": "publication",
+  "resource_type_title": "Preprint",
+  "version": "1.0",
+  "license": "cc-by-nc-nd-4.0",
+  "access_right": "open",
+  "creators": [
+    "Long, Leon Calvin, II"
+  ],
+  "keywords": [
+    "decision gates",
+    "deterministic adjudication",
+    "LLM output verification",
+    "agent authorization",
+    "benchmark",
+    "reproducibility"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.25140293",
+      "relation": "references",
+      "resource_type": "dataset",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25108975",
+      "relation": "cites",
+      "resource_type": "publication",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25101554",
+      "relation": "cites",
+      "resource_type": "publication",
+      "scheme": "doi"
+    }
+  ],
+  "communities": [
+    null
+  ],
+  "zenodo_url": "https://zenodo.org/records/25140296",
+  "zenodo_modified": "2026-12-13T01:44:18.787962+00:00",
+  "mirrored_at": "2026-12-13T09:24:16Z",
+  "files": [
+    {
+      "key": "certification-by-measurement.md",
+      "filename": "certification-by-measurement.md",
+      "size": 12531,
+      "zenodo_checksum": "md5:9db83c3aeaca6d21d300f00c84252f2c",
+      "sha256": "0693f6d3c5934dd42add38d620b17497acfdeb746cdb359fbd573977f1488c5b"
+    },
+    {
+      "key": "certification-by-measurement.pdf",
+      "filename": "certification-by-measurement.pdf",
+      "size": 41525,
+      "zenodo_checksum": "md5:0abafd270e5e5ffd66d0b52a0348b14e",
+      "sha256": "dad5d023f138d524c2cd4b3b632cd93f76a12000680b8c8bc52d2fba34342dc2"
+    }
+  ]
+}

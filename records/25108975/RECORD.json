@@ -1,0 +1,51 @@
+{
+  "record_id": "25108975",
+  "doi": "10.5281/zenodo.25108975",
+  "concept_doi": "10.5281/zenodo.25108974",
+  "title": "A Single Core, Four Directions: Deterministic Decisions for Outbound Claims, Outbound Actions, Inbound Content, and Quorum Signatures",
+  "description": "<p>A system built on a language model has four places where something consequential can happen: a claim can leave as text, an action can leave as a dispatch, content can arrive from outside, and a record can be signed as agreed. In most such systems each place is governed by its own mechanism, or by nothing. This paper describes one system in which all four are decided by the same small deterministic function, and it separates the evidence for each direction rather than presenting the four as one result. The core takes a proposal, a boundary and a set of inputs, and returns one of three verdicts, ALLOW, REFUSE or ASK_OWNER, together with the hash of the rule it decided under. Every decision produces a receipt that records `executed: false`, because a verdict authorizes and does not act. We report what has actually been run in each direction: seven published adjudication fixtures and a live product surface for claims, seven fixtures plus three tamper checks plus nine browser cases plus two recorded plan executions for actions, a two-way provenance self-test for inbound content, and recorded two-of-three crossings for signatures. We then grade those results per direction, and say plainly where each grade is weak, including the fact that the quorum certifies agreement about bytes and nothing about truth.</p><p><strong>Scope note.</strong> Four directions are described and each is graded separately. Nothing in this record reaches the grade of strong, and the grading scale is stated in the paper. A two-of-three quorum certifies that the same bytes were signed twice; it certifies nothing about truth, and the custody record does not currently support an independence claim.</p>",
+  "publication_date": "2026-12-11",
+  "resource_type": "publication",
+  "resource_type_title": "Other",
+  "version": "1.0",
+  "license": null,
+  "access_right": "open",
+  "creators": [
+    "Long, Leon Calvin, II"
+  ],
+  "keywords": [],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/LLong2026/the-testari-project",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.5281/zenodo.25101848",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ],
+  "communities": [
+    null
+  ],
+  "zenodo_url": "https://zenodo.org/records/25108975",
+  "zenodo_modified": "2026-12-12T00:22:11.543076+00:00",
+  "mirrored_at": "2026-12-13T09:24:16Z",
+  "files": [
+    {
+      "key": "one-core-four-directions.pdf",
+      "filename": "one-core-four-directions.pdf",
+      "size": 129339,
+      "zenodo_checksum": "md5:1c3e59a4259a0f1dd035d1281cf938e3",
+      "sha256": "e81c9fb08640f3bf8358ec0477d6ca21c3ff2d2c5a89888cdb7374682d93b264"
+    },
+    {
+      "key": "main.md",
+      "filename": "main.md",
+      "size": 19729,
+      "zenodo_checksum": "md5:e73e143ace64f46d87e333da5710752f",
+      "sha256": "8ea7ef14211ac12458cfaed9596eb1776e9605382ab7c196229b98f7ce28707f"
+    }
+  ]
+}
