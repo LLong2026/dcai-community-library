@@ -1,13 +1,25 @@
 {
   "community": "dcai",
   "source": "https://zenodo.org/communities/dcai",
-  "mirrored_at": "2026-12-13T09:24:16Z",
+  "mirrored_at": "2026-12-17T09:23:28Z",
   "mirror_rule": "one Zenodo record = one directory under records/, files byte-identical except named policy exclusions",
   "record_count": 125,
   "file_count": 247,
   "excluded_file_count": 1,
-  "total_bytes": 41855669,
+  "total_bytes": 41270832,
   "records": [
+    {
+      "record_id": "25316691",
+      "doi": "10.5281/zenodo.25316691",
+      "title": "DSOS to PQC Lineage Map and Supporting Documents",
+      "publication_date": "2026-12-17",
+      "version": "1.3",
+      "resource_type_title": "Report",
+      "files": 1,
+      "excluded": 0,
+      "bytes": 208499,
+      "path": "records/25316691"
+    },
     {
       "record_id": "25140296",
       "doi": "10.5281/zenodo.25140296",
@@ -1447,18 +1459,6 @@
       "excluded": 0,
       "bytes": 254199,
       "path": "records/23132046"
-    },
-    {
-      "record_id": "22863667",
-      "doi": "10.5281/zenodo.22863667",
-      "title": "DSOS to PQC Lineage Map and Supporting Documents",
-      "publication_date": "2026-09-20",
-      "version": "1.2",
-      "resource_type_title": "Report",
-      "files": 1,
-      "excluded": 0,
-      "bytes": 793336,
-      "path": "records/22863667"
     },
     {
       "record_id": "22837417",

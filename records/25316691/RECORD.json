@@ -1,0 +1,60 @@
+{
+  "record_id": "25316691",
+  "doi": "10.5281/zenodo.25316691",
+  "concept_doi": "10.5281/zenodo.22863666",
+  "title": "DSOS to PQC Lineage Map and Supporting Documents",
+  "description": "<p><strong>VERSION NOTE (v1.3, December 2026)</strong>: the document has been re-set and is now attributed to Squirrel OS Technologies LLC only. The personal name and ORCID identifier have been removed from the cover, the per-page footer and the body text, and the prose no longer refers to the author in the third person. No technical content, figure, DOI or conclusion changed.</p><p><strong>SQUIRL OS RESEARCH DISCLOSURE — READ FIRST</strong>: This record is part of an open-book, AI-assisted research program published under an audit-and-correction doctrine. Every record is audited; errors are corrected only through disclosed, versioned amendments (original versions preserved in the version history). Audit ledger and correction receipts: <a href=\"https://github.com/LLong2026/squirrel-os-lindy-test\">github.com/LLong2026/squirrel-os-lindy-test</a>. This material is a prototype, provided for educational and research purposes only; it is not intended for production use, commercial deployment, or safety-critical environments.</p><p><strong>Purpose Statement:</strong> This document establishes and formalizes the continuous intellectual lineage from Universal Crypto Bridge (UCB) through Deterministic Symmetric Operating System Science (DSOS) and its derived frameworks, culminating in Deterministic Quantum-Resilient Cryptographic Operations (DQCO) and Post-Quantum Cryptography (PQC) alignment. It serves as a citable provenance record.</p><p>VERSION NOTE (v1.2, September 2026): This is the public-release edition of the Lineage Map, published as a dedicated canonical record. Changes from the bundle-record edition (v1.1, DOI 10.5281/zenodo.22841934): cover stamp updated from CONFIDENTIAL DRAFT to PUBLIC RELEASE, per-page DOI+ORCID+disclaimer armor footer added, copyright line aligned to the record license (CC BY-NC-ND 4.0). No other content changed.</p><p><strong>AI USE AND REVIEW DISCLOSURE:</strong> This work was produced with AI assistance and has been strenuously human-reviewed and corrected. Quantitative claims are either verified against the public receipted record (incident ledgers, USPTO filing receipts, benchmark runs) or explicitly labeled as projections. All corrections and amendments are disclosed openly via Zenodo version history and the public transparency ledger. The work stands public and honest, open-book.</p><p><em>This software is a prototype and is provided for educational and research purposes only. It is not intended for production use, commercial deployment, or safety-critical environments. All systems are experimental and may contain defects on them.</em></p>\n<p><strong>Public receipts:</strong> append-only work ledger and determinism-test preregistrations — Lindy test receipts: <a href=\"https://github.com/LLong2026/squirrel-os-lindy-test\">github.com/LLong2026/squirrel-os-lindy-test</a> | Horsemen benchmark preregistrations: <a href=\"https://github.com/LLong2026/four-horsemen\">github.com/LLong2026/four-horsemen</a></p>",
+  "publication_date": "2026-12-17",
+  "resource_type": "publication",
+  "resource_type_title": "Report",
+  "version": "1.3",
+  "license": "cc-by-nc-nd-4.0",
+  "access_right": "open",
+  "creators": [
+    "Squirrel OS Technologies LLC"
+  ],
+  "keywords": [],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.22841934",
+      "relation": "isNewVersionOf",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://github.com/LLong2026",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/LLong2026/squirrel-os-lindy-test",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/LLong2026/four-horsemen",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.5281/zenodo.23462705",
+      "relation": "cites",
+      "scheme": "doi"
+    }
+  ],
+  "communities": [
+    null,
+    null
+  ],
+  "zenodo_url": "https://zenodo.org/records/25316691",
+  "zenodo_modified": "2026-12-17T06:00:01.986256+00:00",
+  "mirrored_at": "2026-12-17T09:23:28Z",
+  "files": [
+    {
+      "key": "DSOS_to_PQC_Lineage_Map_v1.3_Public_Release.pdf",
+      "filename": "DSOS_to_PQC_Lineage_Map_v1.3_Public_Release.pdf",
+      "size": 208499,
+      "zenodo_checksum": "md5:46dc578ae131f04cf364a76eb28e40b3",
+      "sha256": "a6bb4cd4dddfd3401fa8095e3b9536d47c796b6d3085c08ed918959cc52430ae"
+    }
+  ]
+}

@@ -39,9 +39,9 @@ this note is the reason, and the DOI record remains the authority.
 |---|---|
 | Records | 125 |
 | Files | 247 |
-| Bytes | 41,855,669 |
+| Bytes | 41,270,832 |
 | Excluded by policy | 1 |
-| Last mirror | 2026-12-13T09:24:16Z |
+| Last mirror | 2026-12-17T09:23:28Z |
 
 ## Excluded by policy
 
@@ -63,6 +63,7 @@ python3 sync.py
 
 | Published | DOI | Title | Version | Files | Record |
 |---|---|---|---|---|---|
+| 2026-12-17 | [10.5281/zenodo.25316691](https://doi.org/10.5281/zenodo.25316691) | DSOS to PQC Lineage Map and Supporting Documents | 1.3 | 1 | [25316691](records/25316691/) |
 | 2026-12-12 | [10.5281/zenodo.25140296](https://doi.org/10.5281/zenodo.25140296) | Certification by Measurement: A Gate for Claims and a Gate for Actions | 1.0 | 2 | [25140296](records/25140296/) |
 | 2026-12-12 | [10.5281/zenodo.25140293](https://doi.org/10.5281/zenodo.25140293) | Gate Benchmark v1: Labelled Cases for a Claim Gate and an Action Gate | 1.0 | 8 | [25140293](records/25140293/) |
 | 2026-12-11 | [10.5281/zenodo.25108975](https://doi.org/10.5281/zenodo.25108975) | A Single Core, Four Directions: Deterministic Decisions for Outbound Claims, Outbound Actions, Inbound Content, and Quorum Signatures | 1.0 | 2 | [25108975](records/25108975/) |
@@ -183,7 +184,6 @@ python3 sync.py
 | 2026-10-07 | [10.5281/zenodo.23203687](https://doi.org/10.5281/zenodo.23203687) | DSOS to PQC Lineage Map and Supporting Documents |  | 37 | [23203687](records/23203687/) |
 | 2026-10-05 | [10.5281/zenodo.23151356](https://doi.org/10.5281/zenodo.23151356) | First Receipted Human-in-the-Loop Critical Resolution in an Autonomous Self-Healing Infrastructure (N10-ACK) |  | 1 | [23151356](records/23151356/) |
 | 2026-10-04 | [10.5281/zenodo.23132046](https://doi.org/10.5281/zenodo.23132046) | Governed Manifold Specification v1.1 — Amendment Edition: Formal Mathematical Foundation of the Autonomy Substrate |  | 1 | [23132046](records/23132046/) |
-| 2026-09-20 | [10.5281/zenodo.22863667](https://doi.org/10.5281/zenodo.22863667) | DSOS to PQC Lineage Map and Supporting Documents | 1.2 | 1 | [22863667](records/22863667/) |
 | 2026-09-18 | [10.5281/zenodo.22837417](https://doi.org/10.5281/zenodo.22837417) | Provisional Patent Application 64/157,915: Deterministic Constitutional Autonomous Infrastructure Systems and Methods (Specification as Filed) |  | 1 | [22837417](records/22837417/) |
 | 2026-09-01 | [10.5281/zenodo.23105113](https://doi.org/10.5281/zenodo.23105113) | Provisional Patent Application 64/145,825: Self-Healing AI Infrastructure with Chaos-Trained Neural Mesh for Autonomous Anomaly Detection, Pattern Learning, and Human-in-the-Loop Remediation (Specification as Filed) | 1.0 | 1 | [23105113](records/23105113/) |
 | 2026-07-25 | [10.5281/zenodo.21567914](https://doi.org/10.5281/zenodo.21567914) | METHOD, SYSTEM, AND APPARATUS FOR DETERMINISTICALLY GOVERNED PROBABILISTIC NEURAL COMPUTATION | v1.0 | 5 | [21567914](records/21567914/) |
