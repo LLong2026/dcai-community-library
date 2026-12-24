@@ -1,13 +1,25 @@
 {
   "community": "dcai",
   "source": "https://zenodo.org/communities/dcai",
-  "mirrored_at": "2026-12-17T09:23:28Z",
+  "mirrored_at": "2026-12-24T09:20:51Z",
   "mirror_rule": "one Zenodo record = one directory under records/, files byte-identical except named policy exclusions",
   "record_count": 125,
-  "file_count": 247,
+  "file_count": 248,
   "excluded_file_count": 1,
-  "total_bytes": 41270832,
+  "total_bytes": 41277617,
   "records": [
+    {
+      "record_id": "25589044",
+      "doi": "10.5281/zenodo.25589044",
+      "title": "Gate Benchmark v1: Labelled Cases for a Claim Gate and an Action Gate",
+      "publication_date": "2026-12-24",
+      "version": "1.1",
+      "resource_type_title": "Dataset",
+      "files": 9,
+      "excluded": 0,
+      "bytes": 63307,
+      "path": "records/25589044"
+    },
     {
       "record_id": "25316691",
       "doi": "10.5281/zenodo.25316691",
@@ -31,18 +43,6 @@
       "excluded": 0,
       "bytes": 54056,
       "path": "records/25140296"
-    },
-    {
-      "record_id": "25140293",
-      "doi": "10.5281/zenodo.25140293",
-      "title": "Gate Benchmark v1: Labelled Cases for a Claim Gate and an Action Gate",
-      "publication_date": "2026-12-12",
-      "version": "1.0",
-      "resource_type_title": "Dataset",
-      "files": 8,
-      "excluded": 0,
-      "bytes": 56522,
-      "path": "records/25140293"
     },
     {
       "record_id": "25108975",

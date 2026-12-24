@@ -38,10 +38,10 @@ this note is the reason, and the DOI record remains the authority.
 | | |
 |---|---|
 | Records | 125 |
-| Files | 247 |
-| Bytes | 41,270,832 |
+| Files | 248 |
+| Bytes | 41,277,617 |
 | Excluded by policy | 1 |
-| Last mirror | 2026-12-17T09:23:28Z |
+| Last mirror | 2026-12-24T09:20:51Z |
 
 ## Excluded by policy
 
@@ -63,9 +63,9 @@ python3 sync.py
 
 | Published | DOI | Title | Version | Files | Record |
 |---|---|---|---|---|---|
+| 2026-12-24 | [10.5281/zenodo.25589044](https://doi.org/10.5281/zenodo.25589044) | Gate Benchmark v1: Labelled Cases for a Claim Gate and an Action Gate | 1.1 | 9 | [25589044](records/25589044/) |
 | 2026-12-17 | [10.5281/zenodo.25316691](https://doi.org/10.5281/zenodo.25316691) | DSOS to PQC Lineage Map and Supporting Documents | 1.3 | 1 | [25316691](records/25316691/) |
 | 2026-12-12 | [10.5281/zenodo.25140296](https://doi.org/10.5281/zenodo.25140296) | Certification by Measurement: A Gate for Claims and a Gate for Actions | 1.0 | 2 | [25140296](records/25140296/) |
-| 2026-12-12 | [10.5281/zenodo.25140293](https://doi.org/10.5281/zenodo.25140293) | Gate Benchmark v1: Labelled Cases for a Claim Gate and an Action Gate | 1.0 | 8 | [25140293](records/25140293/) |
 | 2026-12-11 | [10.5281/zenodo.25108975](https://doi.org/10.5281/zenodo.25108975) | A Single Core, Four Directions: Deterministic Decisions for Outbound Claims, Outbound Actions, Inbound Content, and Quorum Signatures | 1.0 | 2 | [25108975](records/25108975/) |
 | 2026-12-11 | [10.5281/zenodo.25101848](https://doi.org/10.5281/zenodo.25101848) | The model proposes, the gate decides: dispatch-layer authorization and its receipts | 1.1 | 4 | [25101848](records/25101848/) |
 | 2026-12-08 | [10.5281/zenodo.24991493](https://doi.org/10.5281/zenodo.24991493) | Amendment: the seats are separate, and what separation buys | 1.1 | 1 | [24991493](records/24991493/) |
