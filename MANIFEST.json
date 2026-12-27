@@ -1,13 +1,25 @@
 {
   "community": "dcai",
   "source": "https://zenodo.org/communities/dcai",
-  "mirrored_at": "2026-12-26T09:23:17Z",
+  "mirrored_at": "2026-12-27T09:22:38Z",
   "mirror_rule": "one Zenodo record = one directory under records/, files byte-identical except named policy exclusions",
-  "record_count": 125,
-  "file_count": 258,
+  "record_count": 126,
+  "file_count": 260,
   "excluded_file_count": 1,
-  "total_bytes": 41318768,
+  "total_bytes": 41386209,
   "records": [
+    {
+      "record_id": "25672106",
+      "doi": "10.5281/zenodo.25672106",
+      "title": "Three Gates, One Core: Admission, grounding and action control in a deployed agent, certified",
+      "publication_date": "2026-12-26",
+      "version": null,
+      "resource_type_title": "Other",
+      "files": 2,
+      "excluded": 0,
+      "bytes": 67441,
+      "path": "records/25672106"
+    },
     {
       "record_id": "25640573",
       "doi": "10.5281/zenodo.25640573",

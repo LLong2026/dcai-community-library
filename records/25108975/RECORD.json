@@ -8,7 +8,7 @@
   "resource_type": "publication",
   "resource_type_title": "Other",
   "version": "1.0",
-  "license": null,
+  "license": "cc-by-nc-nd-4.0",
   "access_right": "open",
   "creators": [
     "Long, Leon Calvin, II"
@@ -18,11 +18,13 @@
     {
       "identifier": "https://github.com/LLong2026/the-testari-project",
       "relation": "isSupplementedBy",
+      "resource_type": "software",
       "scheme": "url"
     },
     {
       "identifier": "10.5281/zenodo.25101848",
       "relation": "references",
+      "resource_type": "publication",
       "scheme": "doi"
     }
   ],
@@ -30,8 +32,8 @@
     null
   ],
   "zenodo_url": "https://zenodo.org/records/25108975",
-  "zenodo_modified": "2026-12-12T00:22:11.543076+00:00",
-  "mirrored_at": "2026-12-13T09:24:16Z",
+  "zenodo_modified": "2026-12-27T01:08:05.818901+00:00",
+  "mirrored_at": "2026-12-27T09:22:38Z",
   "files": [
     {
       "key": "one-core-four-directions.pdf",

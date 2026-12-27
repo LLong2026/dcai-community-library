@@ -1,0 +1,40 @@
+{
+  "record_id": "25672106",
+  "doi": "10.5281/zenodo.25672106",
+  "concept_doi": "10.5281/zenodo.25672105",
+  "title": "Three Gates, One Core: Admission, grounding and action control in a deployed agent, certified",
+  "description": "<p><strong>Three deterministic gates around one model, certified on the running system.</strong> We describe and certify a deployed conversational agent whose model calls are bracketed by three deterministic gates: an admission gate before any model call, a grounding gate at egress, and an action gate in front of any effect on the world. The model is an input to the system, not a decision-maker inside it. Six certification runs were executed against the live system on 26 December 2026. Admission coverage now reads PASS with zero open model paths: of eight paths reachable from the user interface, five are gated, two reach the model only through the gated router, and one is excused in writing. The egress gate graded twenty scripted turns with no failures against preregistered expectations: nine figures were established, four were falsified and flagged, and seven turns produced figures with nothing declared. Gate determinism held across three repetitions of five cases, with a byte-identical replay returning the same row rather than a duplicate. The action gate refused a missing identifier, an unknown identifier and a real pending request without altering the target row.</p>",
+  "publication_date": "2026-12-26",
+  "resource_type": "publication",
+  "resource_type_title": "Other",
+  "version": null,
+  "license": "cc-by-nc-nd-4.0",
+  "access_right": "open",
+  "creators": [
+    "Long, Leon Calvin, II"
+  ],
+  "keywords": [],
+  "related_identifiers": [],
+  "communities": [
+    null
+  ],
+  "zenodo_url": "https://zenodo.org/records/25672106",
+  "zenodo_modified": "2026-12-27T00:45:45.212371+00:00",
+  "mirrored_at": "2026-12-27T09:22:38Z",
+  "files": [
+    {
+      "key": "THREE_GATES_ONE_CORE_20261226.md",
+      "filename": "THREE_GATES_ONE_CORE_20261226.md",
+      "size": 17250,
+      "zenodo_checksum": "md5:b6f5dfcf51055bbcb739fa6437c7221b",
+      "sha256": "e40a53f5a746d5b97b4e9ba0cc1f7e9759518b76a8a520f90fe0b2eeeb8db679"
+    },
+    {
+      "key": "THREE_GATES_ONE_CORE_20261226.pdf",
+      "filename": "THREE_GATES_ONE_CORE_20261226.pdf",
+      "size": 50191,
+      "zenodo_checksum": "md5:c1ff64ffff1c3f5b8c49ef23158713e1",
+      "sha256": "13b5d10521689f6f358b14335d6cf951c211e2d40ada9be765be6c0fc1c50ea0"
+    }
+  ]
+}
