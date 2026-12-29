@@ -1,0 +1,56 @@
+{
+  "record_id": "25717218",
+  "doi": "10.5281/zenodo.25717218",
+  "concept_doi": "10.5281/zenodo.25705250",
+  "title": "DSOS Science: Deterministic Systems, Ordinal State, and the Auditable Gate",
+  "description": "<p><strong>DSOS Science</strong> is a 26-chapter textbook for a one-semester course on deterministic,\nauditable systems. It develops discrete state spaces and their topology, the typed geometry of claims, the\nKolmogorov&ndash;Shannon bridge between compressibility and determinism, Satoshi Ordinal Targeting as a\nwell-founded total order on events, the JasperOS kernel and its syscall path, the distributed mesh kernel with\nits Byzantine quorum rule, the Universal Bridge between systems, governance and solvency, the provenance DAG,\nlifecycle proofs, the seven-level invariant stack, and the delivered gate as it operates in admission,\ngrounding and action control.</p>\n\n<p>Every chapter carries learning objectives, worked examples, exercises and a summary. Theorem, definition and\ncorollary numbering runs continuously across the book. Each result carries either a proof or an explicit\nstatement of its status, including the theorem cited from classical information theory that is not proved\nhere.</p>\n\n<p>Chapter 17 records the measured validation rather than asserting performance: the gate's hash-chained\nledger and its reproduced entry preimage, five vendor models behind one gate with receipted blocks and\nreleases, the held-out egress corpus and the admission corpus, a count derived by paging a live listing rather\nthan quoted from a header, the containment cage at 109 of 109 falsifiers with zero escapes, the identity,\nroundtrip and oracle suites, and the Dual Mesh frontier leg. Every figure there carries the version and date it\nwas measured against.</p>\n\n<p>The PDF is printed from the same chapter records that the online reader serves, so the two cannot diverge.\nThe reader is at https://dsos-science-learning.base44.app and is login-gated.</p>\n<p><strong>Version 1.1</strong> corrects the certificate bound in Theorem 4.1 to O(|S| · |A|), states the quadratic form as the case where the action set is no larger than the state set, and carries that correction through chapters 1, 14 and 15 and the theorem index. Version 1.0 remains as published.</p>",
+  "publication_date": "2026-12-28",
+  "resource_type": "publication",
+  "resource_type_title": "Book",
+  "version": "1.1",
+  "license": "cc-by-nc-nd-4.0",
+  "access_right": "open",
+  "creators": [
+    "Long, Leon Calvin, II"
+  ],
+  "keywords": [
+    "deterministic systems",
+    "auditability",
+    "invariant preservation",
+    "Byzantine quorum",
+    "ordinal state",
+    "claim grounding",
+    "textbook",
+    "DSOS"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.25672106",
+      "relation": "references",
+      "resource_type": "publication-article",
+      "scheme": "doi"
+    }
+  ],
+  "communities": [
+    null
+  ],
+  "zenodo_url": "https://zenodo.org/records/25717218",
+  "zenodo_modified": "2026-12-28T13:04:43.507808+00:00",
+  "mirrored_at": "2026-12-29T09:21:26Z",
+  "files": [
+    {
+      "key": "dsos_science_textbook.md",
+      "filename": "dsos_science_textbook.md",
+      "size": 316347,
+      "zenodo_checksum": "md5:7126ea65ba9c934a64428513ca352e20",
+      "sha256": "ffcdc5f399a9ded7198b7abf12e90704a875e43d31777f9b0a460f5be7bcf472"
+    },
+    {
+      "key": "dsos_science_textbook.pdf",
+      "filename": "dsos_science_textbook.pdf",
+      "size": 406789,
+      "zenodo_checksum": "md5:19126732eed021354984e2c6161f3536",
+      "sha256": "9ee511602f410199de9ac513604e9afbcf05fbbea63ef71005c550a0cb678a54"
+    }
+  ]
+}
