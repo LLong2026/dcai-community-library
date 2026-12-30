@@ -1,0 +1,56 @@
+{
+  "record_id": "25778419",
+  "doi": "10.5281/zenodo.25778419",
+  "concept_doi": "10.5281/zenodo.25705250",
+  "title": "DSOS Science: Deterministic Systems, Ordinal State, and the Auditable Gate",
+  "description": "<p><strong>DSOS Science</strong> is a 26-chapter textbook for a one-semester course on deterministic,\nauditable systems. It develops discrete state spaces and their topology, the typed geometry of claims, the\nKolmogorov&ndash;Shannon bridge between compressibility and determinism, Satoshi Ordinal Targeting as a\nwell-founded total order on events, the JasperOS kernel and its syscall path, the distributed mesh kernel with\nits Byzantine quorum rule, the Universal Bridge between systems, governance and solvency, the provenance DAG,\nlifecycle proofs, the seven-level invariant stack, and the delivered gate as it operates in admission,\ngrounding and action control.</p>\n\n<p>Every chapter carries learning objectives, worked examples, exercises and a summary. Theorem, definition and\ncorollary numbering runs continuously across the book. Each result carries either a proof or an explicit\nstatement of its status, including the theorem cited from classical information theory that is not proved\nhere.</p>\n\n<p>Chapter 17 records the measured validation rather than asserting performance: the gate's hash-chained\nledger and its reproduced entry preimage, five vendor models behind one gate with receipted blocks and\nreleases, the held-out egress corpus and the admission corpus, a count derived by paging a live listing rather\nthan quoted from a header, the containment cage at 109 of 109 falsifiers with zero escapes, the identity,\nroundtrip and oracle suites, and the Dual Mesh frontier leg. Every figure there carries the version and date it\nwas measured against.</p>\n\n<p>The PDF is printed from the same chapter records that the online reader serves, so the two cannot diverge.\nThe reader is at https://dsos-science-learning.base44.app and is login-gated.</p>\n<p><strong>Version 1.1</strong> corrects the certificate bound in Theorem 4.1 to O(|S| · |A|), states the quadratic form as the case where the action set is no larger than the state set, and carries that correction through chapters 1, 14 and 15 and the theorem index. Version 1.0 remains as published.</p>\n<p><strong>Version 1.2</strong> corrects three defects found while preparing the instructor edition. The mesh quorum in &sect;20.3 now states the condition 2q &minus; N &ge; f + 1 rather than a fixed &lfloor;n/3&rfloor;+1 formula, which at five nodes gave a quorum of two and no Byzantine tolerance. &sect;22.1 now says six governance dimensions, matching the six it lists. And the quantum risk score tiers in &sect;21.4 are half-open, so a score between 0.89 and 0.90 is classified rather than left without a mandated policy. Versions 1.0 and 1.1 remain as published.</p>",
+  "publication_date": "2026-12-30",
+  "resource_type": "publication",
+  "resource_type_title": "Book",
+  "version": "1.2",
+  "license": "cc-by-nc-nd-4.0",
+  "access_right": "open",
+  "creators": [
+    "Long, Leon Calvin, II"
+  ],
+  "keywords": [
+    "deterministic systems",
+    "auditability",
+    "invariant preservation",
+    "Byzantine quorum",
+    "ordinal state",
+    "claim grounding",
+    "textbook",
+    "DSOS"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.25672106",
+      "relation": "references",
+      "resource_type": "publication-article",
+      "scheme": "doi"
+    }
+  ],
+  "communities": [
+    null
+  ],
+  "zenodo_url": "https://zenodo.org/records/25778419",
+  "zenodo_modified": "2026-12-30T04:39:57.407733+00:00",
+  "mirrored_at": "2026-12-30T09:24:46Z",
+  "files": [
+    {
+      "key": "dsos_science_textbook.pdf",
+      "filename": "dsos_science_textbook.pdf",
+      "size": 407284,
+      "zenodo_checksum": "md5:4d75ee8284211501a4047946c1d4b541",
+      "sha256": "799768aee336056191e8bb81c2b9538c91fb5f35d1b3a8ecc8691da3f15cbb31"
+    },
+    {
+      "key": "dsos_science_textbook.md",
+      "filename": "dsos_science_textbook.md",
+      "size": 316689,
+      "zenodo_checksum": "md5:1ddd447bd6308d9a3616e328e330e9e2",
+      "sha256": "88b6fd4ba5b8a79d4a41992d3d7d39c604da295e5ec3272434d54e708ec62201"
+    }
+  ]
+}
