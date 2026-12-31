@@ -1,24 +1,24 @@
 {
   "community": "dcai",
   "source": "https://zenodo.org/communities/dcai",
-  "mirrored_at": "2026-12-30T09:24:46Z",
+  "mirrored_at": "2026-12-31T09:23:52Z",
   "mirror_rule": "one Zenodo record = one directory under records/, files byte-identical except named policy exclusions",
   "record_count": 127,
   "file_count": 262,
   "excluded_file_count": 1,
-  "total_bytes": 42110182,
+  "total_bytes": 42129771,
   "records": [
     {
-      "record_id": "25778419",
-      "doi": "10.5281/zenodo.25778419",
+      "record_id": "25817987",
+      "doi": "10.5281/zenodo.25817987",
       "title": "DSOS Science: Deterministic Systems, Ordinal State, and the Auditable Gate",
-      "publication_date": "2026-12-30",
-      "version": "1.2",
+      "publication_date": "2026-12-31",
+      "version": "1.3",
       "resource_type_title": "Book",
       "files": 2,
       "excluded": 0,
-      "bytes": 723973,
-      "path": "records/25778419"
+      "bytes": 743562,
+      "path": "records/25817987"
     },
     {
       "record_id": "25672106",

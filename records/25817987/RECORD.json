@@ -1,0 +1,56 @@
+{
+  "record_id": "25817987",
+  "doi": "10.5281/zenodo.25817987",
+  "concept_doi": "10.5281/zenodo.25705250",
+  "title": "DSOS Science: Deterministic Systems, Ordinal State, and the Auditable Gate",
+  "description": "<p><strong>DSOS Science</strong> is a 26-chapter textbook for a one-semester course on deterministic,\nauditable systems. It develops discrete state spaces and their topology, the typed geometry of claims, the\nKolmogorov&ndash;Shannon bridge between compressibility and determinism, Satoshi Ordinal Targeting as a\nwell-founded total order on events, the JasperOS kernel and its syscall path, the distributed mesh kernel with\nits Byzantine quorum rule, the Universal Bridge between systems, governance and solvency, the provenance DAG,\nlifecycle proofs, the seven-level invariant stack, and the delivered gate as it operates in admission,\ngrounding and action control.</p>\n\n<p>Every chapter carries learning objectives, worked examples, exercises and a summary. Theorem, definition and\ncorollary numbering runs continuously across the book. Each result carries either a proof or an explicit\nstatement of its status, including the theorem cited from classical information theory that is not proved\nhere.</p>\n\n<p>Chapter 17 records the measured validation rather than asserting performance: the gate's hash-chained\nledger and its reproduced entry preimage, five vendor models behind one gate with receipted blocks and\nreleases, the held-out egress corpus and the admission corpus, a count derived by paging a live listing rather\nthan quoted from a header, the containment cage at 109 of 109 falsifiers with zero escapes, the identity,\nroundtrip and oracle suites, and the Dual Mesh frontier leg. Every figure there carries the version and date it\nwas measured against.</p>\n\n<p>The PDF is printed from the same chapter records that the online reader serves, so the two cannot diverge.\nThe reader is at https://dsos-science-learning.base44.app and is login-gated.</p>\n<p><strong>Version 1.1</strong> corrects the certificate bound in Theorem 4.1 to O(|S| · |A|), states the quadratic form as the case where the action set is no larger than the state set, and carries that correction through chapters 1, 14 and 15 and the theorem index. Version 1.0 remains as published.</p>\n<p><strong>Version 1.2</strong> corrects three defects found while preparing the instructor edition. The mesh quorum in &sect;20.3 now states the condition 2q &minus; N &ge; f + 1 rather than a fixed &lfloor;n/3&rfloor;+1 formula, which at five nodes gave a quorum of two and no Byzantine tolerance. &sect;22.1 now says six governance dimensions, matching the six it lists. And the quantum risk score tiers in &sect;21.4 are half-open, so a score between 0.89 and 0.90 is classified rather than left without a mandated policy. Versions 1.0 and 1.1 remain as published.</p><p><strong>v1.3.</strong> Chapter 5 now states the conditions under which the compressibility ratio holds, and records the ablation showing it does not extend to control: where the entropy rate H is taken from, how a measured ratio is read against a certified baseline rather than against 1, that the ratio measures surprise and not correctness, the stationarity assumption and its procedural consequence, an alarm policy with a declared false-alarm budget, and a status label on the worked example recording it as illustrative rather than measured. v1.2 remains unchanged at 10.5281/zenodo.25778419.</p>",
+  "publication_date": "2026-12-31",
+  "resource_type": "publication",
+  "resource_type_title": "Book",
+  "version": "1.3",
+  "license": "cc-by-nc-nd-4.0",
+  "access_right": "open",
+  "creators": [
+    "Long, Leon Calvin, II"
+  ],
+  "keywords": [
+    "deterministic systems",
+    "auditability",
+    "invariant preservation",
+    "Byzantine quorum",
+    "ordinal state",
+    "claim grounding",
+    "textbook",
+    "DSOS"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.25672106",
+      "relation": "references",
+      "resource_type": "publication-article",
+      "scheme": "doi"
+    }
+  ],
+  "communities": [
+    null
+  ],
+  "zenodo_url": "https://zenodo.org/records/25817987",
+  "zenodo_modified": "2026-12-31T01:02:35.383174+00:00",
+  "mirrored_at": "2026-12-31T09:23:52Z",
+  "files": [
+    {
+      "key": "dsos_science_textbook.md",
+      "filename": "dsos_science_textbook.md",
+      "size": 325021,
+      "zenodo_checksum": "md5:e5952738b96318bf83d3b3a8fde1325c",
+      "sha256": "c634de4d815e96a043fd45f0dac8fca0035cc6bc3f0b8d1e9eb5e7a348e3faf4"
+    },
+    {
+      "key": "dsos_science_textbook.pdf",
+      "filename": "dsos_science_textbook.pdf",
+      "size": 418541,
+      "zenodo_checksum": "md5:ef63dfc65f5e479bc1fde8fafa1002ae",
+      "sha256": "1b882d357d69154465449c45e54080dbb4a67df7382c5342dbb23329b0becc16"
+    }
+  ]
+}

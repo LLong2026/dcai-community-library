@@ -39,9 +39,9 @@ this note is the reason, and the DOI record remains the authority.
 |---|---|
 | Records | 127 |
 | Files | 262 |
-| Bytes | 42,110,182 |
+| Bytes | 42,129,771 |
 | Excluded by policy | 1 |
-| Last mirror | 2026-12-30T09:24:46Z |
+| Last mirror | 2026-12-31T09:23:52Z |
 
 ## Excluded by policy
 
@@ -63,7 +63,7 @@ python3 sync.py
 
 | Published | DOI | Title | Version | Files | Record |
 |---|---|---|---|---|---|
-| 2026-12-30 | [10.5281/zenodo.25778419](https://doi.org/10.5281/zenodo.25778419) | DSOS Science: Deterministic Systems, Ordinal State, and the Auditable Gate | 1.2 | 2 | [25778419](records/25778419/) |
+| 2026-12-31 | [10.5281/zenodo.25817987](https://doi.org/10.5281/zenodo.25817987) | DSOS Science: Deterministic Systems, Ordinal State, and the Auditable Gate | 1.3 | 2 | [25817987](records/25817987/) |
 | 2026-12-26 | [10.5281/zenodo.25672106](https://doi.org/10.5281/zenodo.25672106) | Three Gates, One Core: Admission, grounding and action control in a deployed agent, certified |  | 2 | [25672106](records/25672106/) |
 | 2026-12-25 | [10.5281/zenodo.25640573](https://doi.org/10.5281/zenodo.25640573) | Gate Benchmark v1: Labelled Cases for a Claim Gate and an Action Gate | 1.2 | 19 | [25640573](records/25640573/) |
 | 2026-12-17 | [10.5281/zenodo.25316691](https://doi.org/10.5281/zenodo.25316691) | DSOS to PQC Lineage Map and Supporting Documents | 1.3 | 1 | [25316691](records/25316691/) |
